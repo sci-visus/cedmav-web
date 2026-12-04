@@ -1,0 +1,30 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand brand-footer" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="" width="32" height="32">
+        <strong>{{ site.title }}</strong>
+      </a>
+      <p class="footer-about">{{ site.full_name }}, Scientific Computing and Imaging Institute, University of Utah.</p>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        {% for item in site.data.navigation %}
+          {% assign first = item.url | slice: 0 %}
+          <li><a href="{% if first == '/' %}{{ item.url | relative_url }}{% else %}{{ item.url }}{% endif %}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2>Affiliations</h2>
+      <ul>
+        {% for a in site.affiliations %}<li><a href="{{ a.url }}">{{ a.name }}</a></li>{% endfor %}
+        <li><a href="{{ '/news/feed.xml' | relative_url }}">News RSS feed</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © {{ site.time | date: "%Y" }} {{ site.title }} · University of Utah
+  </div>
+</footer>

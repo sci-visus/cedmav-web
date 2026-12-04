@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="article">
+  <header class="article-header container narrow">
+    <p class="eyebrow"><a href="{{ '/research/' | relative_url }}">Research</a> · {{ page.area }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+    {% if page.website %}<p><a class="button" href="{{ page.website }}">Visit website ↗</a></p>{% endif %}
+  </header>
+  {% if page.image %}
+    <figure class="article-hero container narrow"><img src="{{ page.image | relative_url }}" alt=""></figure>
+  {% endif %}
+  <div class="prose container narrow">
+    {{ content }}
+  </div>
+  <p class="container narrow back"><a href="{{ '/research/' | relative_url }}">← All research</a></p>
+</article>

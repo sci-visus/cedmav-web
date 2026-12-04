@@ -1,0 +1,16 @@
+{%- assign e = include.event -%}
+<article class="event-card">
+  {% include event-date.html event=e %}
+  <div class="event-body">
+    <p class="event-meta">
+      {% if e.kind %}<span class="badge">{{ e.kind }}</span>{% endif %}
+      {% if e.organizer %}<span class="badge badge-soft">{{ e.organizer }}</span>{% endif %}
+      <span>{% include event-when.html event=e %}</span>
+    </p>
+    <h3><a href="{{ e.url | relative_url }}">{{ e.title }}</a></h3>
+    {% if e.location %}<p class="event-location">{{ e.location }}</p>{% endif %}
+    {% if e.summary %}<p class="event-summary">{{ e.summary }}</p>{% endif %}
+    {% if e.external_url %}<p class="event-link"><a href="{{ e.external_url }}">Event website ↗</a></p>{% endif %}
+  </div>
+  {% if e.image %}<a class="event-thumb" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ e.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+</article>

@@ -1,0 +1,14 @@
+---
+layout: page
+title: People
+permalink: /people/
+intro: CEDMAV brings together faculty, research scientists and collaborators from the University of Utah and partner institutions.
+---
+{% for g in site.data.people %}
+<section class="people-group">
+  <h2>{{ g.group }}</h2>
+  <div class="people-grid{% if g.group == 'Affiliated' %} people-grid-compact{% endif %}">
+    {% for p in g.people %}{% include person.html person=p %}{% endfor %}
+  </div>
+</section>
+{% endfor %}

@@ -1,0 +1,9 @@
+{%- assign e = include.event -%}
+<span class="event-date">
+  {% if e.date_text %}
+    {% assign parts = e.date_text | split: " " %}
+    <span class="m">{{ parts.first | slice: 0, 3 }}</span><span class="d">{{ parts.last }}</span>
+  {% else %}
+    <span class="m">{{ e.date | date: "%b" }}</span><span class="d">{{ e.date | date: "%-d" }}</span><span class="y">{{ e.date | date: "%Y" }}</span>
+  {% endif %}
+</span>

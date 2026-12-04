@@ -1,0 +1,33 @@
+---
+layout: page
+title: Software
+permalink: /software/
+intro: Open-source tools from CEDMAV for managing, analyzing and visualizing extreme data. Most are on GitHub under the sci-visus organization.
+---
+<div class="grid grid-3">
+  {% for s in site.data.software %}
+  <article class="card software-card">
+    <a class="card-media" href="{{ s.url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ s.image | relative_url }}" alt="" loading="lazy">
+    </a>
+    <div class="card-body">
+      <p class="tag-row">{% for t in s.tags %}<span class="badge badge-soft">{{ t }}</span>{% endfor %}</p>
+      <h3><a href="{{ s.url }}">{{ s.name }}</a></h3>
+      <p>{{ s.description }}</p>
+      {% if s.install %}<code class="install">{{ s.install }}</code>{% endif %}
+      <p class="software-links">
+        <a href="{{ s.url }}">GitHub ↗</a>
+        {% if s.more %}<a href="{{ s.more | relative_url }}">Learn more →</a>{% endif %}
+      </p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+
+<div class="cta-band" style="margin-top: 56px">
+  <div>
+    <h2>More on GitHub</h2>
+    <p>Browse all our repositories, examples and tutorials.</p>
+  </div>
+  <a class="button" href="https://github.com/sci-visus">github.com/sci-visus ↗</a>
+</div>

@@ -1,0 +1,23 @@
+---
+layout: page
+title: Research
+intro: From national data infrastructure to new algorithms, our work spans flagship initiatives, topology, high-dimensional analysis, large-scale visualization, high performance computing and geometric computing.
+---
+<nav class="chips" aria-label="Research areas">
+  {% for area in site.data.research_areas %}
+    <a href="#{{ area.name | slugify }}">{{ area.name }}</a>
+  {% endfor %}
+</nav>
+
+{% assign projects = site.research | sort: "date" | reverse %}
+{% for area in site.data.research_areas %}
+  {% assign in_area = projects | where: "area", area.name %}
+  {% if in_area.size > 0 %}
+  <section class="area" id="{{ area.name | slugify }}">
+    <h2>{{ area.name }}</h2>
+    <div class="grid grid-3">
+      {% for project in in_area %}{% include card.html item=project %}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+{% endfor %}

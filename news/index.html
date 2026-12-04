@@ -1,0 +1,29 @@
+---
+layout: page
+title: News
+intro: Announcements, awards, and stories from CEDMAV and our collaborators.
+---
+{% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in by_year %}
+<section class="news-year">
+  <h2>{{ year.name }}</h2>
+  <ul class="news-list">
+    {% for post in year.items %}
+    <li>
+      <a class="news-item" href="{{ post.url | relative_url }}">
+        <span class="news-thumb">
+          {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% else %}<img class="logo-thumb" src="{{ '/assets/images/logo.svg' | relative_url }}" alt="">{% endif %}
+        </span>
+        <span class="news-text">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          <strong>{{ post.title }}</strong>
+          {% assign blurb = post.summary | default: post.excerpt | strip_html | strip | truncatewords: 30 %}
+          {% if blurb != "" %}<span class="news-blurb">{{ blurb }}</span>{% endif %}
+        </span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<p class="muted">Subscribe via <a href="{{ '/news/feed.xml' | relative_url }}">RSS</a>.</p>

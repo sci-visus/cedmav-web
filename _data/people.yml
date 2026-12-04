@@ -1,0 +1,120 @@
+# People, grouped as shown on the People page.
+#   name:    required
+#   roles:   lines shown under the name (optional)
+#   photo:   file in assets/images/people/ (optional; initials are shown otherwise)
+#   profile: name of a file in _people/ (without .md) -> the person gets a profile page
+#   url:     external page (university page / LinkedIn), used when there is no profile
+#   home:    true to also show the person on the home page
+
+- group: Leadership
+  people:
+    - name: Valerio Pascucci
+      roles: ["Director, CEDMAV", "Professor, Kahlert School of Computing and SCI Institute"]
+      photo: valerio-pascucci.jpg
+      profile: valerio-pascucci
+      home: true
+    - name: Peer-Timo Bremer
+      roles: ["Associate Director for Research, CEDMAV", "Lawrence Livermore National Laboratory"]
+      photo: peer-timo-bremer.jpg
+      profile: peer-timo-bremer
+      home: true
+    - name: Giorgio Scorzelli
+      roles: ["Director of Software Development, CEDMAV", "SCI Institute"]
+      photo: giorgio-scorzelli.jpg
+      profile: giorgio-scorzelli
+      home: true
+    - name: Attila Gyulassy
+      roles: ["Research Computer Scientist", "SCI Institute"]
+      photo: attila-gyulassy.jpg
+      profile: attila-gyulassy
+      home: true
+
+- group: Faculty
+  people:
+    - name: Chris Johnson
+      roles: ["Distinguished Professor of Computer Science", "Founding Director, SCI Institute"]
+      photo: chris-johnson.jpg
+      url: https://sci.utah.edu/people/chris-johnson/
+      home: true
+    - name: Charles Hansen
+      roles: ["Distinguished Professor Emeritus", "Kahlert School of Computing"]
+      photo: charles-hansen.jpg
+      url: https://sci.utah.edu/people/charles-hansen/
+      home: true
+    - name: Mike Kirby
+      roles: ["Professor", "Kahlert School of Computing and SCI Institute"]
+      photo: mike-kirby.jpg
+      url: https://sci.utah.edu/people/mike-kirby/
+      home: true
+    - name: Mary Hall
+      roles: ["Professor", "Kahlert School of Computing"]
+      photo: mary-hall.jpg
+      url: https://www.cs.utah.edu/hall-mary/
+      home: true
+    - name: Jeff Phillips
+      roles: ["Professor, Kahlert School of Computing", "Director, Utah Center for Data Science"]
+      photo: jeff-phillips.jpg
+      url: https://www.cs.utah.edu/phillips-jeff/
+      home: true
+    - name: Suresh Venkatasubramanian
+      roles: ["Professor of Data Science and Computer Science", "Brown University"]
+      photo: suresh-venkatasubramanian.jpg
+      url: https://cs.brown.edu/people/faculty/suresh/
+      home: true
+
+- group: Research Scientists
+  people:
+    - name: Steve Petruzza
+      roles: ["Research Associate", "SCI Institute"]
+      photo: steve-petruzza.jpg
+      profile: steve-petruzza
+      home: true
+
+- group: Software Engineers
+  people:
+    - name: Michael Herron
+      roles: ["Research Computer Scientist", "SCI Institute"]
+      photo: michael-herron.jpg
+      # url: LinkedIn profile not found yet
+    - name: Gnanesh Rasineni
+      roles: ["Research Software Engineer", "SCI Institute"]
+      photo: gnanesh-rasineni.jpg
+      # url: LinkedIn profile not found yet
+    - name: Yash Lele
+      roles: ["Software Developer", "SCI Institute"]
+      photo: yash-lele.jpg
+      url: https://www.linkedin.com/in/yashmlele
+
+- group: Graduate Students
+  people:
+    - name: Aashish Panta
+      roles: ["Ph.D. Student", "Kahlert School of Computing"]
+      photo: aashish-panta.jpg
+      # url: LinkedIn profile not found yet
+    - name: Syed Fahim Ahmed
+      roles: ["Ph.D. Student", "Kahlert School of Computing"]
+      photo: syed-fahim-ahmed.jpg
+      url: https://www.linkedin.com/in/syed-fahim-ahmed/
+    - name: Ishrat Jahan Eliza
+      roles: ["Ph.D. Student", "Kahlert School of Computing"]
+      photo: ishrat-jahan-eliza.jpg
+      url: https://www.linkedin.com/in/ishrat-jahan-eliza-a9a8761a7/
+    - name: Tushar Gautam
+      roles: ["Graduate Research Assistant", "Kahlert School of Computing"]
+      photo: tushar-gautam.jpg
+      # url: LinkedIn profile not found yet
+
+- group: Affiliated
+  people:
+    - name: Alessandra Angelucci
+      url: https://neuroscience.med.utah.edu/faculty/angelucci.php
+    - name: Ashley Spear
+      url: https://mech.utah.edu/faculty/ashley-spear/
+    - name: Michael Czabaj
+      url: https://mech.utah.edu/faculty/michael-czabaj/
+    - name: Aaron Knoll
+    - name: Pania Newell
+      url: https://mech.utah.edu/pania-newell
+    - name: Jackie Chen
+    - name: Michael Papka
+    - name: Jim Ahrens

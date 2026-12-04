@@ -1,0 +1,6 @@
+{%- assign p = include.pub -%}
+<li class="pub">
+  <a class="pub-title" href="{{ p.url }}">{{ p.title }}</a>
+  <span class="pub-authors">{{ p.authors }}</span>
+  <span class="pub-venue">{{ p.venue }}{% if p.venue != "" %}, {% endif %}{{ p.year }}{% if p.citations %} · <span class="pub-cites">{{ p.citations }} citations</span>{% endif %}</span>
+</li>

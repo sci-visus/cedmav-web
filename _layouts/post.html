@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="article">
+  <header class="article-header container narrow">
+    <p class="eyebrow"><a href="{{ '/news/' | relative_url }}">News</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    <h1>{{ page.title }}</h1>
+  </header>
+  {% if page.image %}
+    <figure class="article-hero container narrow"><img src="{{ page.image | relative_url }}" alt=""></figure>
+  {% endif %}
+  <div class="prose container narrow">
+    {{ content }}
+  </div>
+  <nav class="article-nav container narrow" aria-label="More news">
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}"><small>← Newer</small>{{ page.next.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.previous %}<a class="right" href="{{ page.previous.url | relative_url }}"><small>Older →</small>{{ page.previous.title }}</a>{% endif %}
+  </nav>
+</article>

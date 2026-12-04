@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="article">
+  <header class="article-header container narrow">
+    <p class="eyebrow"><a href="{{ '/events/' | relative_url }}">Events</a>{% if page.kind %} · {{ page.kind }}{% endif %}{% if page.organizer %} · {{ page.organizer }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    <ul class="event-facts">
+      <li><strong>When</strong> {% include event-when.html event=page %}</li>
+      {% if page.location %}<li><strong>Where</strong> {{ page.location }}</li>{% endif %}
+    </ul>
+    {% if page.external_url %}<p><a class="button" href="{{ page.external_url }}">Event website ↗</a></p>{% endif %}
+  </header>
+  {% if page.image %}
+    <figure class="article-hero container narrow"><img src="{{ page.image | relative_url }}" alt=""></figure>
+  {% endif %}
+  <div class="prose container narrow">
+    {{ content }}
+  </div>
+  <p class="container narrow back"><a href="{{ '/events/' | relative_url }}">← All events</a></p>
+</article>

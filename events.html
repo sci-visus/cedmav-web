@@ -1,0 +1,34 @@
+---
+layout: page
+title: Events
+permalink: /events/
+intro: Workshops, summits, tutorials and webinars organized by or featuring CEDMAV and its partner initiatives.
+---
+{%- comment -%} An event is "upcoming" until its end date. The site rebuilds weekly, so the lists stay current. {%- endcomment -%}
+{% assign now = site.time | date: "%s" | plus: 0 %}
+{% assign events = site.events | sort: "date" %}
+{% assign upcoming = "" | split: "" %}
+{% assign past = "" | split: "" %}
+{% for e in events %}
+  {% assign last = e.end_date | default: e.date | date: "%s" | plus: 86400 %}
+  {% if last >= now %}{% assign upcoming = upcoming | push: e %}{% else %}{% assign past = past | push: e %}{% endif %}
+{% endfor %}
+
+<section class="events-section">
+  <h2>Upcoming</h2>
+  {% if upcoming.size > 0 %}
+    <div class="event-list">{% for e in upcoming %}{% include event-card.html event=e %}{% endfor %}</div>
+  {% else %}
+    <p class="muted">No upcoming events right now. Check back soon.</p>
+  {% endif %}
+</section>
+
+<section class="events-section">
+  <h2>Past events</h2>
+  {% assign past = past | reverse %}
+  {% assign by_year = past | group_by_exp: "e", "e.date | date: '%Y'" %}
+  {% for y in by_year %}
+    <h3 class="events-year">{{ y.name }}</h3>
+    <div class="event-list event-list-past">{% for e in y.items %}{% include event-card.html event=e %}{% endfor %}</div>
+  {% endfor %}
+</section>

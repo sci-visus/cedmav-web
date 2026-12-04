@@ -1,0 +1,73 @@
+# ---------------------------------------------------------------------------
+# Site settings. After editing this file, restart `bundle exec jekyll serve`.
+# ---------------------------------------------------------------------------
+title: CEDMAV
+full_name: Center for Extreme Data Management Analysis and Visualization
+description: >-
+  The Center for Extreme Data Management Analysis and Visualization (CEDMAV)
+  focuses on theoretical and algorithmic research, systems development, and
+  tool deployment for dealing with extreme data.
+
+# Where the site is published. For https://sci-visus.github.io/cedmav-web keep
+# as is. With a custom domain (e.g. https://cedmav.sci.utah.edu) set `url` to
+# the domain and `baseurl` to "".
+url: "https://sci-visus.github.io"
+baseurl: "/cedmav-web"
+
+# Links shown in the footer
+affiliations:
+  - name: SCI Institute
+    url: https://www.sci.utah.edu/
+  - name: Kahlert School of Computing
+    url: https://www.cs.utah.edu/
+  - name: University of Utah
+    url: https://www.utah.edu/
+publications_url: https://scholar.google.com/citations?hl=en&user=Wh-qjBsAAAAJ
+
+# ---------------------------------------------------------------------------
+# Content structure (you normally don't need to touch anything below)
+# ---------------------------------------------------------------------------
+permalink: /news/:title/
+future: true   # needed so upcoming events (future dates) are published
+
+collections:
+  research:
+    output: true
+    permalink: /research/:name/
+  events:
+    output: true
+    permalink: /events/:name/
+  people:
+    output: true
+    permalink: /people/:name/
+
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }
+  - scope: { type: research }
+    values: { layout: project }
+  - scope: { type: events }
+    values: { layout: event }
+  - scope: { type: people }
+    values: { layout: profile }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: news/feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
+  - _templates

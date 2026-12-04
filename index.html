@@ -1,0 +1,150 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="eyebrow eyebrow-light">SCI Institute · University of Utah</p>
+    <h1>Center for Extreme Data Management, Analysis and Visualization</h1>
+    <p class="lead">Theoretical and algorithmic research, systems development, and tool deployment for dealing with extreme data.</p>
+    <p class="hero-actions">
+      <a class="button" href="{{ '/research/' | relative_url }}">Explore our research</a>
+      <a class="button button-ghost" href="{{ '/news/' | relative_url }}">Latest news</a>
+    </p>
+  </div>
+</section>
+
+<section class="section pillars-section">
+  <div class="container pillars">
+    <div class="pillar">
+      <span class="pillar-icon" aria-hidden="true">∑</span>
+      <h2>Research</h2>
+      <p>Theory and algorithms for extreme data: topological data analysis, multiresolution representations, high-dimensional analysis and AI.</p>
+      <a href="{{ '/publications/' | relative_url }}">Publications →</a>
+    </div>
+    <div class="pillar">
+      <span class="pillar-icon" aria-hidden="true">⌘</span>
+      <h2>Systems</h2>
+      <p>Open-source software such as OpenVisus, idx2 and MSCEER that stream, compress and analyze massive scientific datasets.</p>
+      <a href="{{ '/software/' | relative_url }}">Software →</a>
+    </div>
+    <div class="pillar">
+      <span class="pillar-icon" aria-hidden="true">◎</span>
+      <h2>Deployment</h2>
+      <p>National infrastructure that puts these tools in scientists' hands: the National Science Data Fabric, NSF CI Compass and Harbor Health Cloud.</p>
+      <a href="{{ '/research/#flagship-initiatives' | relative_url }}">Initiatives →</a>
+    </div>
+  </div>
+</section>
+
+{% assign featured = site.research | where: "featured", true | first %}
+{% if featured %}
+<section class="section section-soft">
+  <div class="container feature">
+    <div class="feature-media"><img src="{{ featured.image | relative_url }}" alt="" loading="lazy"></div>
+    <div class="feature-text">
+      <p class="eyebrow">Flagship initiative</p>
+      <h2>{{ featured.title }}</h2>
+      <p>{{ featured.summary }}</p>
+      <a class="button" href="{{ featured.url | relative_url }}">Learn more</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Flagship initiatives</h2>
+      <a href="{{ '/research/#flagship-initiatives' | relative_url }}">All initiatives →</a>
+    </div>
+    <div class="grid grid-3">
+      {% assign initiatives = site.research | where: "area", "Flagship Initiatives" | where_exp: "p", "p.featured != true" | sort: "date" | reverse %}
+      {% for project in initiatives limit: 3 %}
+        {% include card.html item=project %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="impact">
+  <div class="container impact-grid">
+    <div><span class="impact-value">{{ site.data.publications.stats.citations }}</span><span class="impact-label">Google Scholar citations (CEDMAV director)</span></div>
+    <div><span class="impact-value">{{ site.data.publications.stats.h_index }}</span><span class="impact-label">h-index (Google Scholar)</span></div>
+    <div><span class="impact-value">$42M</span><span class="impact-label">ARPA-H Harbor Health Cloud</span></div>
+    <div><span class="impact-value">$9M</span><span class="impact-label">NSF award making NSDF a national service</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Latest news</h2>
+      <a href="{{ '/news/' | relative_url }}">All news →</a>
+    </div>
+    <div class="grid grid-3">
+      {% for post in site.posts limit: 3 %}
+        {% capture meta %}{{ post.date | date: "%B %-d, %Y" }}{% endcapture %}
+        {% include card.html item=post meta=meta %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% assign now = site.time | date: "%s" | plus: 0 %}
+{% assign events = site.events | sort: "date" %}
+{% assign upcoming = "" | split: "" %}
+{% for e in events %}{% assign last = e.end_date | default: e.date | date: "%s" | plus: 86400 %}{% if last >= now %}{% assign upcoming = upcoming | push: e %}{% endif %}{% endfor %}
+{% if upcoming.size > 0 %}
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Upcoming events</h2>
+      <a href="{{ '/events/' | relative_url }}">All events →</a>
+    </div>
+    <div class="event-list">
+      {% for e in upcoming limit: 3 %}{% include event-card.html event=e %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Research</h2>
+      <a href="{{ '/research/' | relative_url }}">All projects →</a>
+    </div>
+    <div class="grid grid-3">
+      {% assign projects = site.research | where_exp: "p", "p.area != 'Flagship Initiatives'" | sort: "date" | reverse %}
+      {% for project in projects limit: 6 %}
+        {% include card.html item=project meta=project.area %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>People</h2>
+      <a href="{{ '/people/' | relative_url }}">Meet the team →</a>
+    </div>
+    <div class="people-strip">
+      {% for g in site.data.people %}{% for p in g.people %}{% if p.home %}
+        <a class="people-chip" href="{% if p.profile %}{{ '/people/' | append: p.profile | append: '/' | relative_url }}{% elsif p.url %}{{ p.url }}{% else %}{{ '/people/' | relative_url }}{% endif %}">
+          <img class="avatar" src="{{ '/assets/images/people/' | append: p.photo | relative_url }}" alt="" loading="lazy">
+          <span>{{ p.name }}</span>
+        </a>
+      {% endif %}{% endfor %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section partners">
+  <div class="container">
+    <p class="eyebrow">We work with</p>
+    <ul class="partner-list">
+      {% for p in site.data.partners %}<li>{{ p }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>

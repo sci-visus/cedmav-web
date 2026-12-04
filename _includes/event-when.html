@@ -1,0 +1,6 @@
+{%- assign e = include.event -%}
+{%- if e.date_text -%}{{ e.date_text }}
+{%- elsif e.end_date -%}
+  {%- assign m1 = e.date | date: "%m" -%}{%- assign m2 = e.end_date | date: "%m" -%}
+  {{ e.date | date: "%B %-d" }}–{% if m1 == m2 %}{{ e.end_date | date: "%-d, %Y" }}{% else %}{{ e.end_date | date: "%B %-d, %Y" }}{% endif %}
+{%- else -%}{{ e.date | date: "%B %-d, %Y" }}{%- endif -%}

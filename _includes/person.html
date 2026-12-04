@@ -1,0 +1,14 @@
+{%- assign p = include.person -%}
+{%- if p.profile -%}{%- assign link = '/people/' | append: p.profile | append: '/' | relative_url -%}{%- else -%}{%- assign link = p.url -%}{%- endif -%}
+<div class="person{% if p.profile %} person-linked{% endif %}">
+  {% if p.photo %}
+    <img class="avatar" src="{{ '/assets/images/people/' | append: p.photo | relative_url }}" alt="Photo of {{ p.name }}" loading="lazy">
+  {% else %}
+    {% assign parts = p.name | split: " " %}
+    <span class="avatar avatar-initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+  {% endif %}
+  <div>
+    <h3>{% if link %}<a href="{{ link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+    {% for r in p.roles %}<p>{{ r }}</p>{% endfor %}
+  </div>
+</div>

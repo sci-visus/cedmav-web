@@ -1,0 +1,13 @@
+# Main menu. `url` starting with "/" is a page of this site; anything else is external.
+- title: Research
+  url: /research/
+- title: News
+  url: /news/
+- title: People
+  url: /people/
+- title: Publications
+  url: /publications/
+- title: Software
+  url: /software/
+- title: Events
+  url: /events/

@@ -1,0 +1,85 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+intro: Selected publications by CEDMAV researchers, from foundational work in topological data analysis and large-scale visualization to today's work on national data infrastructure and AI-driven science.
+---
+{% assign pubs = site.data.publications %}
+
+<section class="pub-stats" aria-label="Citation metrics">
+  <div class="stat"><span class="stat-value">{{ pubs.stats.citations }}</span><span class="stat-label">Citations</span></div>
+  <div class="stat"><span class="stat-value">{{ pubs.stats.h_index }}</span><span class="stat-label">h-index</span></div>
+  <div class="stat"><span class="stat-value">{{ pubs.stats.i10_index }}</span><span class="stat-label">i10-index</span></div>
+  <div class="stat"><span class="stat-value">{{ pubs.stats.citations_since_2021 }}</span><span class="stat-label">Citations since 2021</span></div>
+</section>
+
+{% assign max = 0 %}
+{% for y in pubs.citations_per_year %}{% if y.count > max %}{% assign max = y.count %}{% endif %}{% endfor %}
+<figure class="chart-card">
+  <figcaption>
+    <h2>Citations per year</h2>
+    <p class="muted">Valerio Pascucci, Google Scholar ({{ pubs.updated }}). The last year is year-to-date.</p>
+  </figcaption>
+  <div class="bar-chart" role="img" aria-label="Bar chart of citations per year">
+    <div class="bar-grid" aria-hidden="true"><span>{{ max }}</span><span></span><span>0</span></div>
+    <div class="bars">
+      {% for y in pubs.citations_per_year %}
+        {% assign h = y.count | times: 100 | divided_by: max %}
+        <div class="bar-col" tabindex="0">
+          <div class="bar" style="height: {{ h }}%"></div>
+          <span class="bar-tip">{{ y.year }}: <strong>{{ y.count }}</strong> citations</span>
+          {% assign mod = y.year | modulo: 5 %}
+          <span class="bar-label">{% if mod == 0 or forloop.first or forloop.last %}{{ y.year }}{% endif %}</span>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+  <details class="chart-table">
+    <summary>Show data table</summary>
+    <table><thead><tr><th>Year</th><th>Citations</th></tr></thead><tbody>
+      {% for y in pubs.citations_per_year %}<tr><td>{{ y.year }}</td><td>{{ y.count }}</td></tr>{% endfor %}
+    </tbody></table>
+  </details>
+</figure>
+
+<section class="pub-section">
+  <h2>Research themes</h2>
+  <div class="theme-grid">
+    {% for t in pubs.themes %}
+    <a class="theme-card" href="#{{ t.id }}">
+      <span class="theme-img"><img src="{{ t.image | relative_url }}" alt="" loading="lazy"></span>
+      <span class="theme-text"><strong>{{ t.name }}</strong><span>{{ t.description }}</span></span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="pub-section">
+  <h2>Recent publications</h2>
+  {% assign by_year = pubs.recent | group_by: "year" %}
+  {% for y in by_year %}
+    <h3 class="pub-year">{{ y.name }}</h3>
+    <ol class="pub-list">{% for p in y.items %}{% include publication.html pub=p %}{% endfor %}</ol>
+  {% endfor %}
+</section>
+
+<section class="pub-section">
+  <h2>Highly cited work by theme</h2>
+  {% for t in pubs.themes %}
+  <div class="theme-block" id="{{ t.id }}">
+    <div class="theme-head">
+      <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
+      <div><h3>{{ t.name }}</h3><p>{{ t.description }}</p></div>
+    </div>
+    <ol class="pub-list">{% for p in t.papers %}{% include publication.html pub=p %}{% endfor %}</ol>
+  </div>
+  {% endfor %}
+</section>
+
+<div class="cta-band">
+  <div>
+    <h2>Full publication list</h2>
+    <p>The complete list of publications, with up-to-date citation counts, is on Google Scholar.</p>
+  </div>
+  <a class="button" href="{{ pubs.scholar_url }}">Open Google Scholar ↗</a>
+</div>

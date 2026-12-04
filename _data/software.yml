@@ -1,0 +1,55 @@
+# Open-source software shown on /software/. Add a tool by copying an entry.
+#   image: file in assets/images/uploads/ (optional)
+#   tags:  short labels shown on the card
+- name: OpenVisus
+  description: "Streaming, multiresolution data management and interactive visualization of massive scientific data, from laptops to HPC and the cloud. Powers NSDF dashboards and petascale NASA climate exploration."
+  url: https://github.com/sci-visus/OpenVisus
+  more: /research/openvisus/
+  image: /assets/images/uploads/Valerio-Pascucci-Data-Access-768x361-1.png
+  tags: [C++, Python, BSD]
+  install: pip install OpenVisus
+
+- name: openvisuspy
+  description: "Python package for building interactive OpenVisus dashboards in Jupyter notebooks and on the web."
+  url: https://github.com/sci-visus/openvisuspy
+  image: /assets/images/uploads/nsdf-climate.jpg
+  tags: [Python, Dashboards]
+
+- name: OpenVisusJS
+  description: "Web viewer based on the ViSUS visualization framework for exploring large datasets in the browser."
+  url: https://github.com/sci-visus/OpenVisusJS
+  image: /assets/images/uploads/weather.png
+  tags: [JavaScript, Web]
+
+- name: idx2
+  description: "Compressed file format for 2D and 3D scientific data. Retrieve data at the resolution and error tolerance you need from a single dataset."
+  url: https://github.com/sci-visus/idx2
+  image: /assets/images/uploads/foot_isosurface_2k_v1.png
+  tags: [C++, Python, Compression]
+
+- name: PIDX
+  description: "Parallel I/O library that writes HPC simulation output directly into hierarchical, multiresolution IDX layouts at scale."
+  url: https://github.com/sci-visus/PIDX
+  more: /research/pidx/
+  image: /assets/images/uploads/PIDX.png
+  tags: [C, MPI, HPC]
+
+- name: MSCEER
+  description: "Morse-Smale complex extraction, exploration and reasoning: fast, accurate topological feature extraction in scalar fields."
+  url: https://github.com/sci-visus/MSCEER
+  more: /research/morse-smale-complex-extraction-exploration-and-reasoning-msceer/
+  image: /assets/images/uploads/MSCEER.png
+  tags: [C++, Topology, BSD-3]
+
+- name: Natural HHD
+  description: "Reference implementation of the natural Helmholtz-Hodge decomposition for flows with open boundaries."
+  url: https://github.com/bhatiaharsh/naturalHHD
+  more: /research/the-natural-helmholtz-hodge-decomposition/
+  image: /assets/images/uploads/JICF_nHHD.png
+  tags: [C++, Vector fields]
+
+- name: Open SciVis Datasets
+  description: "Curated collection of scientific visualization datasets with previews and metadata, ready to download."
+  url: https://github.com/sci-visus/open-scivis-datasets
+  image: /assets/images/uploads/topology.png
+  tags: [Datasets]

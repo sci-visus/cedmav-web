@@ -1,0 +1,389 @@
+# Publications shown on /publications/.
+# Source: Google Scholar profile of Valerio Pascucci (December 2026).
+# To add a paper, copy an entry under `recent:` and edit it. Names in <strong> are CEDMAV members.
+
+scholar_url: https://scholar.google.com/citations?hl=en&user=Wh-qjBsAAAAJ
+updated: "December 2026"
+stats:
+  citations: "19,134"
+  h_index: 72
+  i10_index: 243
+  citations_since_2021: "5,524"
+citations_per_year:
+  - { year: 1999, count: 67 }
+  - { year: 2000, count: 86 }
+  - { year: 2001, count: 124 }
+  - { year: 2002, count: 217 }
+  - { year: 2003, count: 321 }
+  - { year: 2004, count: 417 }
+  - { year: 2005, count: 452 }
+  - { year: 2006, count: 538 }
+  - { year: 2007, count: 562 }
+  - { year: 2008, count: 659 }
+  - { year: 2009, count: 699 }
+  - { year: 2010, count: 541 }
+  - { year: 2011, count: 731 }
+  - { year: 2012, count: 799 }
+  - { year: 2013, count: 771 }
+  - { year: 2014, count: 798 }
+  - { year: 2015, count: 799 }
+  - { year: 2016, count: 847 }
+  - { year: 2017, count: 953 }
+  - { year: 2018, count: 908 }
+  - { year: 2019, count: 1053 }
+  - { year: 2020, count: 873 }
+  - { year: 2021, count: 926 }
+  - { year: 2022, count: 974 }
+  - { year: 2023, count: 911 }
+  - { year: 2024, count: 921 }
+  - { year: 2025, count: 926 }
+  - { year: 2026, count: 863 }
+recent:
+  - title: "The National Science Data Fabric as a Digital Backbone for AI-Guided Neutron Experiments"
+    authors: "J Marquez, KH Ng, L Drane, R Watson, K Gofron, B Vacaliuc, Z Thurman, et al."
+    venue: "Computing in Science & Engineering 28 (3), 104-112"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:YXeC4bxG7-IC
+  - title: "The Making of a Community Dark Matter Dataset with the National Science Data Fabric"
+    authors: "A Roberts, J Marquez, KH NG, K Mickelson, <strong>A Panta</strong>, <strong>G Scorzelli</strong>, A Gooch, et al."
+    venue: "Computing in Science & Engineering"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:kk7MRXTjMocC
+    citations: 1
+  - title: "Multi-Agent Discovery and Resource-Aware Autonomous Exploration of Scientific Datasets"
+    authors: "<strong>A Panta</strong>, H Lee, <strong>G Scorzelli</strong>, K Yun, <strong>V Pascucci</strong>"
+    venue: "2026 IEEE International Conference on eScience (eScience), 848-857"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:DGpvO1n63MYC
+  - title: "Tensions between FAIR principles and scientific data practice from researcher interviews"
+    authors: "<strong>A Gyulassy</strong>, <strong>S Petruzza</strong>, M Sutherlin, J Christopher, J Marquez, et al."
+    venue: "2026 IEEE International Conference on eScience (eScience), 100-106"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:6MVT8mER-OMC
+  - title: "Topology‐based Visual Analysis of Hydrothermal Plumes"
+    authors: "A Kamakshidasan, T Jain, K Bemis, <strong>V Pascucci</strong>"
+    venue: "Computer Graphics Forum, e70442"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:5-bGDoUgDrYC
+  - title: "Geometry‐Aware Alignment and Comparison of Hierarchical Morse Complexes with Applications"
+    authors: "A Venkat, <strong>A Gyulassy</strong>, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>"
+    venue: "Computer Graphics Forum, e70449"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:gPamCmV4epEC
+  - title: "Materializing Inter-Channel Relationships With Multi-Density Woodcock Tracking"
+    authors: "A Sahistan, S Zellmann, H Miao, N Morrical, I Wald, <strong>V Pascucci</strong>"
+    venue: "IEEE Transactions on Visualization and Computer Graphics"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:ZbXHRDTBJTgC
+    citations: 2
+  - title: "Quantifying the Impact of Lossy Compression on Neural Generative Surrogate Modeling"
+    authors: "Z Li, H Menon, C Jekel, <strong>V Pascucci</strong>, P Lindstrom"
+    venue: "2026 IEEE International Parallel and Distributed Processing Symposium (IPDPS …"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:Iq19BMNozs4C
+    citations: 1
+  - title: "Strategic investments in data democratization for scientific innovation"
+    authors: "M Taufer, <strong>V Pascucci</strong>, CR Kirkpatrick, IT Foster"
+    venue: "The International Journal of High Performance Computing Applications 40 (1 …"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:OC7j4ufeY2cC
+    citations: 2
+  - title: "Animating Petascale Time-varying Data on Commodity Hardware with LLM-assisted Scripting"
+    authors: "<strong>IJ Eliza</strong>, X Huang, <strong>A Panta</strong>, A Sahistan, Z Li, AA Gooch, <strong>V Pascucci</strong>"
+    venue: "arXiv preprint arXiv:2603.07053"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:rQKKVauEoioC
+    citations: 3
+  - title: "PC-MIL: Decoupling Feature Resolution from Supervision Scale in Whole-Slide Learning"
+    authors: "<strong>SF Ahmed</strong>, <strong>G Rasineni</strong>, F Koehler, AZB Aziz, M Wang, <strong>A Gyulassy</strong>, et al."
+    venue: "arXiv preprint arXiv:2604.12100"
+    year: 2026
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:W8gSVh4kTHQC
+  - title: "Expanding Access to Science Participation: A FAIR Framework for Petascale Data Visualization and Analytics"
+    authors: "<strong>A Panta</strong>, A Sahistan, X Huang, AA Gooch, <strong>G Scorzelli</strong>, H Torres, P Klein, et al."
+    venue: "IEEE Transactions on Visualization and Computer Graphics"
+    year: 2025
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:LLUdpdcEW3AC
+    citations: 3
+  - title: "Large Data Acquisition and Analytics at Synchrotron Radiation Facilities"
+    authors: "<strong>A Panta</strong>, <strong>G Scorzelli</strong>, AA Gooch, W Sun, KS Shanks, S Sarker, D Bougie, et al."
+    venue: "2025 IEEE International Conference on Big Data (BigData), 4954-4963"
+    year: 2025
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:00hq1xGbIBsC
+    citations: 4
+  - title: "Scalable climate data analysis: Balancing petascale fidelity and computational cost"
+    authors: "<strong>A Panta</strong>, A Gooch, <strong>G Scorzelli</strong>, M Taufer, <strong>V Pascucci</strong>"
+    venue: "2025 IEEE 25th International Symposium on Cluster, Cloud and Internet …"
+    year: 2025
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:Ef4XXjhdXvQC
+    citations: 5
+  - title: "Approximate Puzzlepiece Compositing"
+    authors: "X Huang, W Usher, <strong>V Pascucci</strong>"
+    venue: "IEEE Transactions on Visualization and Computer Graphics 31 (6), 3746-3757"
+    year: 2025
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:hXkWDDAEazwC
+  - title: "The ECP ALPINE project: In situ and post hoc visualization infrastructure and analysis capabilities for exascale"
+    authors: "J Ahrens, M Arienti, U Ayachit, J Bennett, R Binyahib, A Biswas, et al."
+    venue: "The International Journal of High Performance Computing Applications 39 (1 …"
+    year: 2025
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:ipvhVhH6zQ8C
+    citations: 12
+  - title: "Cybersecurity in the age of generative AI: A systematic taxonomy of AI-powered vulnerability assessment and risk management"
+    authors: "SL Mirtaheric, N Movahed, R Shahbazian, <strong>V Pascucci</strong>, A Pugliese"
+    venue: "Future Generation Computer Systems, 108107"
+    year: 2025
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:tFyepMjQr3wC
+    citations: 33
+  - title: "AVA: towards autonomous visualization agents through visual perception‐driven decision‐making"
+    authors: "S Liu, H Miao, Z Li, M Olson, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+    venue: "Computer Graphics Forum 43 (3), e15093"
+    year: 2024
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:AeM5kdmBKVwC
+    citations: 58
+  - title: "Web-based visualization and analytics of petascale data: Equity as a tide that lifts all boats"
+    authors: "<strong>A Panta</strong>, X Huang, N McCurdy, D Ellsworth, AA Gooch, <strong>G Scorzelli</strong>, et al."
+    venue: "2024 ieee 14th symposium on large data analysis and visualization (ldav), 1-11"
+    year: 2024
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:0d9pApVQ-n0C
+    citations: 20
+  - title: "Enhancing scientific research with fair digital objects in the national science data fabric"
+    authors: "M Taufer, H Martinez, J Luettgau, L Whitnah, <strong>G Scorzelli</strong>, P Newell, et al."
+    venue: "Computing in Science & Engineering 25 (5), 39-47"
+    year: 2024
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:XJogQLJr2CkC
+    citations: 14
+  - title: "Bimodal visualization of industrial X-Ray and neutron computed tomography data"
+    authors: "X Huang, H Miao, H Kim, A Townsend, K Champley, J Tringe, <strong>V Pascucci</strong>, et al."
+    venue: "IEEE Transactions on Visualization and Computer Graphics 31 (4), 2196-2210"
+    year: 2024
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:d3xjRt2Mi1YC
+    citations: 4
+  - title: "“Understanding robustness lottery”: a geometric visual comparative analysis of neural network pruning approaches"
+    authors: "Z Li, S Liu, X Yu, K Bhavya, J Cao, JD Diffenderfer, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>"
+    venue: "IEEE transactions on visualization and computer graphics 31 (9), 6337-6352"
+    year: 2024
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:vbti4gW_9XwC
+    citations: 6
+  - title: "Visualization literacy of multimodal large language models: A comparative study"
+    authors: "Z Li, H Miao, <strong>V Pascucci</strong>, S Liu"
+    venue: "arXiv preprint arXiv:2407.10996"
+    year: 2024
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:Qy-rCirNo-8C
+    citations: 23
+themes:
+  - name: "Topological Data Analysis"
+    id: topology
+    image: /assets/images/uploads/MSCEER.png
+    description: "Contour trees, Reeb graphs and Morse-Smale complexes that extract robust, multi-scale features from scalar data."
+    papers:
+      - title: "The contour spectrum"
+        authors: "CL Bajaj, <strong>V Pascucci</strong>, DR Schikore"
+        venue: "Proceedings. Visualization'97 (Cat. No. 97CB36155), 167-173"
+        year: 1997
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:u-x6o8ySG0sC
+        citations: 557
+      - title: "Contour trees and small seed sets for isosurface traversal"
+        authors: "M Van Kreveld, R van Oostrum, C Bajaj, <strong>V Pascucci</strong>, D Schikore"
+        venue: "Proceedings of the thirteenth annual symposium on Computational geometry …"
+        year: 1997
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:9yKSN-GCB0IC
+        citations: 476
+      - title: "Robust on-line computation of Reeb graphs: simplicity and speed"
+        authors: "<strong>V Pascucci</strong>, <strong>G Scorzelli</strong>, <strong>PT Bremer</strong>, A Mascarenhas"
+        venue: "ACM SIGGRAPH 2007 papers, 58-es"
+        year: 2007
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:roLk4NBRz8UC
+        citations: 374
+      - title: "Morse-Smale complexes for piecewise linear 3-manifolds"
+        authors: "H Edelsbrunner, J Harer, V Natarajan, <strong>V Pascucci</strong>"
+        venue: "Proceedings of the nineteenth annual symposium on Computational geometry …"
+        year: 2003
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:IjCSPb-OGe4C
+        citations: 361
+      - title: "A practical approach to Morse-Smale complex computation: Scalability and generality"
+        authors: "<strong>A Gyulassy</strong>, <strong>PT Bremer</strong>, B Hamann, <strong>V Pascucci</strong>"
+        venue: "IEEE Transactions on Visualization and Computer Graphics 14 (6), 1619-1626"
+        year: 2008
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:QIV2ME_5wuYC
+        citations: 290
+      - title: "A topological hierarchy for functions on triangulated surfaces"
+        authors: "<strong>PT Bremer</strong>, B Hamann, H Edelsbrunner, <strong>V Pascucci</strong>"
+        venue: "IEEE Transactions on Visualization and Computer Graphics 10 (4), 385-396"
+        year: 2004
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:Y0pCki6q_DkC
+        citations: 303
+      - title: "Topological landscapes: A terrain metaphor for scientific data"
+        authors: "G Weber, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>"
+        venue: "IEEE Transactions on Visualization and Computer Graphics 13 (6), 1416-1423"
+        year: 2007
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:Wp0gIr-vW9MC
+        citations: 149
+  - name: "Large Data & Multiresolution"
+    id: large-data
+    image: /assets/images/uploads/PIDX.png
+    description: "Hierarchical layouts, out-of-core and progressive techniques that make massive datasets interactive."
+    papers:
+      - title: "Visualization of large terrains made easy"
+        authors: "P Lindstrom, <strong>V Pascucci</strong>"
+        venue: "Proceedings Visualization, 2001. VIS'01., 363-574"
+        year: 2001
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:u5HHmVD_uO8C
+        citations: 510
+      - title: "Terrain simplification simplified: A general framework for view-dependent out-of-core visualization"
+        authors: "P Lindstrom, <strong>V Pascucci</strong>"
+        venue: "IEEE Transactions on Visualization and Computer graphics 8 (3), 239-254"
+        year: 2002
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:d1gkVwhDpl0C
+        citations: 488
+      - title: "Global static indexing for real-time exploration of very large regular grids"
+        authors: "<strong>V Pascucci</strong>, RJ Frank"
+        venue: "Proceedings of the 2001 ACM/IEEE Conference on Supercomputing, 2-2"
+        year: 2001
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:YsMSGLbcyi4C
+        citations: 231
+      - title: "Cache-oblivious mesh layouts"
+        authors: "SE Yoon, P Lindstrom, <strong>V Pascucci</strong>, D Manocha"
+        venue: "ACM SIGGRAPH 2005 Papers, 886-893"
+        year: 2005
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:Se3iqnhoufwC
+        citations: 181
+      - title: "Analysis of large-scale scalar data using hixels"
+        authors: "D Thompson, JA Levine, JC Bennett, <strong>PT Bremer</strong>, <strong>A Gyulassy</strong>, <strong>V Pascucci</strong>, et al."
+        venue: "2011 IEEE symposium on large data analysis and visualization, 23-30"
+        year: 2011
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:MGPUR4WVBMEC
+        citations: 135
+  - name: "HPC & In Situ Analysis"
+    id: hpc
+    image: /assets/images/uploads/Manycore1.png
+    description: "Analysis and visualization that run alongside extreme-scale simulations on supercomputers."
+    papers:
+      - title: "Combining in-situ and in-transit processing to enable extreme-scale scientific analysis"
+        authors: "JC Bennett, H Abbasi, <strong>PT Bremer</strong>, R Grout, <strong>A Gyulassy</strong>, T Jin, S Klasky, et al."
+        venue: "SC'12: Proceedings of the International Conference on High Performance …"
+        year: 2012
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:VjBpw8Hezy4C
+        citations: 300
+      - title: "A terminology for in situ visualization and analysis systems"
+        authors: "H Childs, SD Ahern, J Ahrens, AC Bauer, J Bennett, EW Bethel, et al."
+        venue: "The International Journal of High Performance Computing Applications 34 (6 …"
+        year: 2020
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:Gs1AF5H0x94C
+        citations: 128
+      - title: "In-situ feature extraction of large scale combustion simulations using segmented merge trees"
+        authors: "AG Landge, <strong>V Pascucci</strong>, <strong>A Gyulassy</strong>, JC Bennett, H Kolla, J Chen, et al."
+        venue: "SC'14: Proceedings of the International Conference for High Performance …"
+        year: 2014
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:tFzHCjejgA0C
+        citations: 92
+      - title: "Analyzing network health and congestion in dragonfly-based supercomputers"
+        authors: "A Bhatele, N Jain, Y Livnat, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+        venue: "2016 IEEE International Parallel and Distributed Processing Symposium (IPDPS …"
+        year: 2016
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:0Kh4an1R61UC
+        citations: 122
+      - title: "RTX beyond ray tracing: Exploring the use of hardware ray tracing cores for tet-mesh point location."
+        authors: "I Wald, W Usher, N Morrical, L Lediaev, <strong>V Pascucci</strong>"
+        venue: "High Performance Graphics (Short Papers) 7, 13"
+        year: 2019
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:RZBefGmQYygC
+        citations: 86
+  - name: "High-Dimensional Data & AI"
+    id: high-dim
+    image: /assets/images/uploads/nddav.png
+    description: "Visual analytics for high-dimensional functions and for interpreting machine learning models."
+    papers:
+      - title: "Visualizing high-dimensional data: Advances in the past decade"
+        authors: "S Liu, D Maljovec, B Wang, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>"
+        venue: "IEEE transactions on visualization and computer graphics 23 (3), 1249-1268"
+        year: 2016
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:Oo_WeVVXg5wC
+        citations: 643
+      - title: "Visual exploration of high dimensional scalar functions"
+        authors: "S Gerber, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>, R Whitaker"
+        venue: "IEEE transactions on visualization and computer graphics 16 (6), 1271-1280"
+        year: 2010
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:NaGl4SEjCO4C
+        citations: 143
+      - title: "Visual exploration of semantic relationships in neural word embeddings"
+        authors: "S Liu, <strong>PT Bremer</strong>, JJ Thiagarajan, V Srikumar, B Wang, Y Livnat, et al."
+        venue: "IEEE transactions on visualization and computer graphics 24 (1), 553-562"
+        year: 2017
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:1YatL4jblGcC
+        citations: 181
+      - title: "NLIZE: A perturbation-driven visual interrogation tool for analyzing and interpreting natural language inference models"
+        authors: "S Liu, Z Li, T Li, V Srikumar, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+        venue: "IEEE transactions on visualization and computer graphics 25 (1), 651-660"
+        year: 2018
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:P2d6BWbXU0IC
+        citations: 78
+      - title: "AVA: towards autonomous visualization agents through visual perception‐driven decision‐making"
+        authors: "S Liu, H Miao, Z Li, M Olson, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+        venue: "Computer Graphics Forum 43 (3), e15093"
+        year: 2024
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:AeM5kdmBKVwC
+        citations: 58
+  - name: "Vector Fields & Geometry"
+    id: geometry
+    image: /assets/images/uploads/JICF_nHHD.png
+    description: "Flow decomposition, surface quadrangulation, mesh compression and geometric modeling."
+    papers:
+      - title: "The Helmholtz-Hodge decomposition—a survey"
+        authors: "H Bhatia, G Norgard, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+        venue: "IEEE Transactions on visualization and computer graphics 19 (8), 1386-1404"
+        year: 2012
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:e3CVSTJ63dQC
+        citations: 488
+      - title: "The natural Helmholtz-Hodge decomposition for open-boundary flow analysis"
+        authors: "H Bhatia, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+        venue: "IEEE transactions on visualization and computer graphics 20 (11), 1566-1578"
+        year: 2014
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:qCaWouos7ogC
+        citations: 82
+      - title: "Spectral surface quadrangulation"
+        authors: "S Dong, <strong>PT Bremer</strong>, M Garland, <strong>V Pascucci</strong>, JC Hart"
+        venue: "ACM Transactions on Graphics (TOG) 25 (3), 1057-1066"
+        year: 2006
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:JhbybO29vGQC
+        citations: 726
+      - title: "Single resolution compression of arbitrary triangular meshes with properties"
+        authors: "CL Bajaj, <strong>V Pascucci</strong>, G Zhuang"
+        venue: "Computational Geometry 14 (1-3), 167-186"
+        year: 1999
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:Tyk-4Ss8FVUC
+        citations: 201
+  - name: "Science Applications"
+    id: applications
+    image: /assets/images/uploads/Particledetonation.png
+    description: "Discoveries in combustion, climate, materials, chemistry and neuroscience enabled by our methods."
+    papers:
+      - title: "Understanding the structure of the turbulent mixing layer in hydrodynamic instabilities"
+        authors: "D Laney, A Mascarenhas, P Miller, <strong>V Pascucci</strong>"
+        venue: "IEEE Transactions on Visualization and Computer Graphics 12 (5), 1053-1060"
+        year: 2006
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:M3ejUd6NZC8C
+        citations: 245
+      - title: "Turbulence effects on cellular burning structures in lean premixed hydrogen flames"
+        authors: "M Day, J Bell, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>, V Beckner, M Lijewski"
+        venue: "Combustion and Flame 156 (5), 1035-1045"
+        year: 2009
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:ZeXyd9-uunAC
+        citations: 216
+      - title: "Ensemble-vis: A framework for the statistical visualization of ensemble data"
+        authors: "K Potter, A Wilson, <strong>PT Bremer</strong>, D Williams, C Doutriaux, <strong>V Pascucci</strong>, et al."
+        venue: "2009 IEEE international conference on data mining workshops, 233-240"
+        year: 2009
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:J_g5lzvAfSwC
+        citations: 324
+      - title: "TopoMS: Comprehensive topological exploration for molecular and condensed‐matter systems"
+        authors: "H Bhatia, AG Gyulassy, V Lordi, JE Pask, <strong>V Pascucci</strong>, <strong>PT Bremer</strong>"
+        venue: "Journal of computational chemistry 39 (16), 936-952"
+        year: 2018
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:KKBjqD86ppkC
+        citations: 87
+      - title: "A virtual reality visualization tool for neuron tracing"
+        authors: "W Usher, P Klacansky, F Federer, <strong>PT Bremer</strong>, A Knoll, J Yarch, et al."
+        venue: "IEEE transactions on visualization and computer graphics 24 (1), 994-1003"
+        year: 2017
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=100&citation_for_view=Wh-qjBsAAAAJ:h-xndbdg2koC
+        citations: 126

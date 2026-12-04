@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{%- comment -%} Photo and roles come from _data/people.yml (entry whose `profile` matches this file). {%- endcomment -%}
+{%- assign me = nil -%}
+{%- for g in site.data.people -%}{%- for p in g.people -%}
+  {%- if p.profile == page.slug -%}{%- assign me = p -%}{%- endif -%}
+{%- endfor -%}{%- endfor -%}
+<article class="article profile">
+  <div class="container narrow">
+    <p class="eyebrow"><a href="{{ '/people/' | relative_url }}">People</a></p>
+    <header class="profile-header">
+      {% if me.photo %}<img class="profile-photo" src="{{ '/assets/images/people/' | append: me.photo | relative_url }}" alt="Photo of {{ page.title }}">{% endif %}
+      <div>
+        <h1>{{ page.title }}</h1>
+        {% for r in me.roles %}<p class="profile-role">{{ r }}</p>{% endfor %}
+        {% if page.links %}
+        <p class="profile-links">
+          {% for l in page.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}
+        </p>
+        {% endif %}
+      </div>
+    </header>
+
+    {% if page.expertise %}
+    <section class="profile-section">
+      <h2>Expertise</h2>
+      <ul class="tags">{% for e in page.expertise %}<li>{{ e }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
+    <section class="profile-section prose">
+      <h2>Background</h2>
+      {{ content }}
+    </section>
+
+    {% if page.education %}
+    <section class="profile-section">
+      <h2>Education</h2>
+      <ul class="plain-list">{% for e in page.education %}<li>{{ e }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
+    {% if page.honors %}
+    <section class="profile-section">
+      <h2>Selected honors</h2>
+      <ul class="plain-list">{% for e in page.honors %}<li>{{ e }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
+    {% if page.certifications %}
+    <section class="profile-section">
+      <h2>Certifications</h2>
+      <ul class="plain-list">{% for e in page.certifications %}<li>{{ e }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
+    <p class="back"><a href="{{ '/people/' | relative_url }}">← All people</a></p>
+  </div>
+</article>

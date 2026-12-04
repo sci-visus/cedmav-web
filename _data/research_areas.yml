@@ -1,0 +1,9 @@
+# Research areas, in the order shown on the Research page.
+# A project joins an area by setting `area:` (exactly one of these names) in its front matter.
+- name: Flagship Initiatives
+- name: Topology
+- name: High-Dimensional Data Analysis and Visualization
+- name: Large Data Visualization
+- name: High Performance Computing
+- name: Geometric Computing
+- name: Research Highlights
