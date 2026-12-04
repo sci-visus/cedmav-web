@@ -14,7 +14,7 @@ NSDF is led by Michela Taufer (University of Tennessee, PI and co-director) and 
 
 ### From pilot to national service
 
-On September 1, 2026, NSDF moved from a pilot project to a production-grade national cyberinfrastructure supported by a **$9M award** from the NSF Integrated Data Systems and Services (IDSS) program.
+NSDF began as an NSF pilot led by the University of Utah ([award #2138811](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2138811), $5.6M, PI Valerio Pascucci). On September 1, 2026, NSDF moved from a pilot project to a production-grade national cyberinfrastructure supported by a **$9M award** from the NSF Integrated Data Systems and Services (IDSS) program ([award #2609465](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2609465)).
 
 ### How it works
 

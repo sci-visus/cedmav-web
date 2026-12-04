@@ -389,3 +389,24 @@ p { margin: 0 0 1em; }
 .partners { padding: 56px 0 72px; text-align: center; }
 .partner-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; }
 .partner-list li { padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-weight: 500; font-size: .92rem; background: var(--white); }
+
+/* ---------- Profile extras ---------- */
+.profile-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 0 0 36px; }
+.profile-stats .stat { padding: 16px 18px; }
+.profile-stats .stat-value { font-size: 1.7rem; }
+.profile-projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.profile-projects .theme-img { width: 84px; height: 84px; }
+/* ---------- Funding ---------- */
+.funding-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 8px; }
+.grant { display: flex; gap: 18px; align-items: flex-start; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.grant-sponsor { flex: none; min-width: 76px; text-align: center; padding: 6px 10px; border-radius: 8px; font-size: .8rem; font-weight: 700; letter-spacing: .03em; color: var(--white); background: var(--navy); }
+.grant-sponsor.sponsor-nsf { background: var(--navy-2); }
+.grant-sponsor.sponsor-doe { background: #334155; }
+.grant-sponsor.sponsor-arpa-h { background: var(--accent); }
+.grant-sponsor.sponsor-industry { background: var(--soft); color: var(--ink); border: 1px solid var(--line); }
+.grant-body h3 { font-size: 1.02rem; margin: 0 0 .3em; line-height: 1.4; }
+.grant-body h3 a { color: var(--ink); }
+.grant-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; font-size: .87rem; color: var(--muted); }
+.grant-meta span + span::before { content: "·"; margin-right: 14px; color: var(--line); }
+.grant-role { margin: .3em 0 0; font-size: .9rem; color: var(--text); }
+@media (max-width: 600px) { .grant { flex-direction: column; gap: 8px; } }

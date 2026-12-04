@@ -22,6 +22,12 @@ layout: default
       </div>
     </header>
 
+    {% if page.stats %}
+    <div class="profile-stats">
+      {% for st in page.stats %}<div class="stat"><span class="stat-value">{{ st.value }}</span><span class="stat-label">{{ st.label }}</span></div>{% endfor %}
+    </div>
+    {% endif %}
+
     {% if page.expertise %}
     <section class="profile-section">
       <h2>Expertise</h2>
@@ -33,6 +39,30 @@ layout: default
       <h2>Background</h2>
       {{ content }}
     </section>
+
+    {% if page.projects %}
+    <section class="profile-section">
+      <h2>Projects</h2>
+      <div class="profile-projects">
+        {% for slug in page.projects %}
+          {% assign pr = site.research | where_exp: "r", "r.url contains slug" | first %}
+          {% if pr %}
+          <a class="theme-card" href="{{ pr.url | relative_url }}">
+            <span class="theme-img"><img src="{{ pr.image | relative_url }}" alt="" loading="lazy"></span>
+            <span class="theme-text"><strong>{{ pr.title }}</strong><span>{{ pr.summary | truncatewords: 18 }}</span></span>
+          </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if page.publications %}
+    <section class="profile-section">
+      <h2>Selected publications</h2>
+      <ol class="pub-list">{% for p in page.publications %}{% include publication.html pub=p %}{% endfor %}</ol>
+    </section>
+    {% endif %}
 
     {% if page.education %}
     <section class="profile-section">

@@ -29,4 +29,4 @@ Some aspects cut across all stages: data movement; data representation, ontologi
 - Captures and shares cyberinfrastructure knowledge and best practices through a public resource library, webinars and workshops, such as the 2026 *AI Meets CI* virtual workshop.
 - Brokers connections between cyberinfrastructure professionals across facilities and the broader community.
 
-CI Compass is supported by the NSF Office of Advanced Cyberinfrastructure under grant #2127548.
+CI Compass is supported by the NSF Office of Advanced Cyberinfrastructure under [award #2127548](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2127548). The CI CoE Pilot was funded under [award #1842042](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1842042). In December 2026 NSF launched **CI Compass II** ([award #2626158](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2626158)), which helps research infrastructures responsibly adopt AI for data processing, quality control, metadata generation and workflow automation.
