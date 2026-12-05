@@ -1,0 +1,35 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+intro: Major sponsored projects led by or involving CEDMAV researchers, funded by federal agencies, national laboratories and industry.
+---
+{% assign f = site.data.projects %}
+{% assign current = f | where: "status", "current" %}
+{% assign past = f | where: "status", "past" %}
+
+<section class="pub-stats" aria-label="Sponsors">
+  <div class="stat"><span class="stat-value">NSF</span><span class="stat-label">National Science Foundation</span></div>
+  <div class="stat"><span class="stat-value">DOE</span><span class="stat-label">Department of Energy and national laboratories</span></div>
+  <div class="stat"><span class="stat-value">ARPA-H</span><span class="stat-label">Advanced Research Projects Agency for Health</span></div>
+  <div class="stat"><span class="stat-value">Industry</span><span class="stat-label">ExxonMobil, Intel and others</span></div>
+</section>
+
+<section class="pub-section">
+  <h2>Current projects</h2>
+  <div class="funding-list">{% for g in current %}{% include grant.html grant=g %}{% endfor %}</div>
+</section>
+
+<section class="pub-section">
+  <h2>Past projects</h2>
+  {% assign past = past | sort: "years", "first" | reverse %}
+  {% assign sponsors = "NSF,DOE,NIH,Industry,State of Utah" | split: "," %}
+  {% for sp in sponsors %}
+    {% assign items = past | where: "sponsor", sp %}
+    {% if items.size > 0 %}
+    <h3 class="pub-year">{{ sp }}</h3>
+    <div class="funding-list">{% for g in items %}{% include grant.html grant=g %}{% endfor %}</div>
+    {% endif %}
+  {% endfor %}
+  <p class="muted">Award information from NSF Award Search, USAspending.gov and CEDMAV records. Amounts are total awards as reported by the sponsor.</p>
+</section>

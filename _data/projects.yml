@@ -1,0 +1,391 @@
+# Sponsored projects shown on /projects/. Add a project by copying an entry.
+#   status:  current | past
+#   role:    CEDMAV's role (e.g. "Lead (PI: V. Pascucci)", "Co-PI", "Partner")
+#   amount:  total award as reported by the sponsor (optional)
+#   url:     official award record (optional)
+#   project: page on this site (optional)
+# Sources: NSF Award Search, USAspending.gov, ARPA-H announcement, CEDMAV records (December 2026).
+
+- title: "Harbor Health Cloud (HARBOR): secure national platform for medical imaging AI"
+  sponsor: ARPA-H
+  years: "2026–2029"
+  amount: "up to $42M"
+  role: "Co-lead with Boston Children's Hospital; Utah team led by V. Pascucci"
+  status: current
+  project: /research/harbor-health-cloud/
+
+- title: "Transitioning the National Science Data Fabric Pilot into a National Operational Cyberinfrastructure"
+  sponsor: NSF
+  program: "Integrated Data Systems and Services (IDSS), Category II"
+  award: "2609465"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2609465
+  years: "2026–2029"
+  amount: "$9.0M"
+  role: "Co-PI (V. Pascucci); led by University of Tennessee, Knoxville"
+  status: current
+  project: /research/national-science-data-fabric/
+
+- title: "Piloting the National Science Data Fabric: A Platform Agnostic Testbed for Democratizing Data Delivery"
+  sponsor: NSF
+  program: "Office of Advanced Cyberinfrastructure"
+  award: "2138811"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2138811
+  years: "2021–2027"
+  amount: "$5.6M"
+  role: "Lead institution (PI: V. Pascucci)"
+  status: current
+  project: /research/national-science-data-fabric/
+
+- title: "CI Compass: An NSF Cyberinfrastructure Center of Excellence for Navigating the Major Facilities Data Lifecycle"
+  sponsor: NSF
+  program: "Office of Advanced Cyberinfrastructure"
+  award: "2127548"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2127548
+  years: "2021–2026"
+  amount: "$8.0M"
+  role: "Co-PI (V. Pascucci); led by University of Southern California"
+  status: current
+  project: /research/ci-compass/
+
+- title: "U.S.-Canada Center on Climate-Resilient Western Interconnected Grid"
+  sponsor: NSF
+  program: "Global Centers, Track 1"
+  award: "2330582"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2330582
+  years: "2023–2028"
+  amount: "$5.0M"
+  role: "Co-PI (V. Pascucci)"
+  status: current
+  project: /news/university-of-utah-and-university-of-calgary-launch-u-s-canada-center/
+
+- title: "POSE Phase I: Transitioning OpenViSUS to a Sustainable and Robust Open-Source Ecosystem"
+  sponsor: NSF
+  program: "Pathways to Enable Open-Source Ecosystems (POSE)"
+  award: "2449026"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449026
+  years: "2025–2027"
+  amount: "$300K"
+  role: "ViSUS LLC (CEDMAV spin-off)"
+  status: current
+  project: /research/openvisus/
+
+- title: "EAGER: The Next Generation of Smart Cyberinfrastructure: Efficiency and Productivity Through Artificial Intelligence"
+  sponsor: NSF
+  award: "1941085"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1941085
+  years: "2019–2022"
+  amount: "$300K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Pilot Study for a Cyberinfrastructure Center of Excellence"
+  sponsor: NSF
+  award: "1842042"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1842042
+  years: "2018–2021"
+  amount: "$3.0M"
+  role: "Co-PI (V. Pascucci)"
+  status: past
+  project: /research/ci-compass/
+
+- title: "SBIR Phase I & II: Immediate Delivery of Massive Aerial Imagery to Farmers and Crop Consultants"
+  sponsor: NSF
+  program: "Small Business Innovation Research"
+  award: "1549187, 1738448"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1738448
+  years: "2016–2022"
+  amount: "$896K"
+  role: "ViSUS LLC (CEDMAV spin-off)"
+  status: past
+  project: /research/visoar-for-agriculture/
+
+- title: "EAGER: A Scalable Solution for Processing High-Resolution Brain Connectomics Data"
+  sponsor: NSF
+  program: "Computational Infrastructure for Brain Research"
+  award: "1649923"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1649923
+  years: "2016–2019"
+  amount: "$300K"
+  role: "PI (V. Pascucci), co-PI A. Angelucci"
+  status: past
+
+- title: "DMREF/GOALI: Novel 3D Experiments, Simulations, and Optimization for Accelerated Design of Open-Cell Metallic Foams"
+  sponsor: NSF
+  award: "1629660"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1629660
+  years: "2016–2021"
+  amount: "$952K"
+  role: "Co-PI (V. Pascucci)"
+  status: past
+
+- title: "PFI:AIR-TT: Cost Effective Solutions for Storage and Access of Massive Imagery"
+  sponsor: NSF
+  award: "1602127"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1602127
+  years: "2016–2017"
+  amount: "$199K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "I-Corps: Commercialization of Multiplatform Gigapixel Imaging and Annotation Software"
+  sponsor: NSF
+  award: "1542353"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1542353
+  years: "2015"
+  amount: "$50K"
+  role: "PI (A. Gyulassy)"
+  status: past
+
+- title: "CGV Large: Coupling Simulation and Mesh Generation using Computational Topology"
+  sponsor: NSF
+  award: "1314896"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1314896
+  years: "2013–2018"
+  amount: "$1.19M"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Scalable Algorithms for Multiscale Modeling and Analysis of Turbulent Combustion"
+  sponsor: NSF
+  award: "0904631"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=0904631
+  years: "2010–2016"
+  amount: "$1.5M"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "EAGER: Exploring Morse Theoretic Tools for Automatic Mesh Generation and Simulation on Surfaces"
+  sponsor: NSF
+  award: "1045032"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1045032
+  years: "2010–2011"
+  amount: "$100K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Scalable Data Management, Analysis, and Visualization (SDAV) Institute"
+  sponsor: DOE
+  program: "Office of Science, SciDAC"
+  award: "DE-SC0007446"
+  years: "2012–2018"
+  amount: "$2.25M (Utah)"
+  role: "Utah PI (V. Pascucci)"
+  status: past
+
+- title: "PIPER: Performance Insight for Programmers and Exascale Runtimes"
+  sponsor: DOE
+  program: "Office of Science"
+  award: "DE-SC0010498"
+  years: "2013–2017"
+  amount: "$572K"
+  role: "Utah PI (V. Pascucci)"
+  status: past
+
+- title: "Carbon-Capture Multidisciplinary Simulation Center: UQ-Predictive Simulation for High-Efficiency Electric Power Generation with Carbon Capture"
+  sponsor: DOE
+  program: "NNSA PSAAP II"
+  award: "DE-NA0002375"
+  years: "2014–2020"
+  amount: "$21.3M center"
+  role: "Data management task"
+  status: past
+
+- title: "Unconventional and Renewable Energy Research Utilizing Advanced Computer Simulations"
+  sponsor: DOE
+  award: "DE-EE0004449"
+  years: "2010–2014"
+  amount: "$7.0M"
+  role: "Participant (PI: C. Johnson)"
+  status: past
+
+- title: "ECP ALPINE: in situ visualization and analysis infrastructure for exascale"
+  sponsor: DOE
+  program: "Exascale Computing Project, via Oak Ridge National Laboratory"
+  years: "2019"
+  amount: "$94K"
+  role: "Utah PI (V. Pascucci)"
+  status: past
+
+- title: "Visualization and Analytics Center for Enabling Technologies (VACET)"
+  sponsor: DOE
+  program: "SciDAC"
+  years: "2006–2011"
+  amount: "$2.2M"
+  role: "Utah PI (V. Pascucci)"
+  status: past
+
+- title: "Variable Precision Computing Strategic Initiative"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory"
+  years: "2017–2019"
+  amount: "$295K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Advanced Quantitative Characterization for Manufacturing"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory"
+  years: "2020"
+  amount: "$100K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Topological Methods and Weaving Tracing for Seismic Image Processing and Annotation"
+  sponsor: Industry
+  program: "ExxonMobil"
+  years: "2018–2020"
+  amount: "$685K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Intel Parallel Computing Center for Data Analysis and Visualization"
+  sponsor: Industry
+  program: "Intel"
+  role: "Utah IPCC"
+  status: past
+  project: /research/large-data-visualization/
+
+- title: "VisStore: Seamless Acquisition, Storage, and Distribution of Massive Imagery"
+  sponsor: DOE
+  program: "SBIR, via ViSUS LLC"
+  award: "DE-SC0020549"
+  amount: "$65K"
+  role: "ViSUS LLC (CEDMAV spin-off)"
+  status: past
+
+- title: "Topological Analysis for HEAF"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory"
+  years: "2019–2020"
+  amount: "$87K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Integrated IDX Data Server with Earth System Grid Federation (ESGF) Node"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory"
+  years: "2014–2015"
+  amount: "$100K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Integrated IDX Data Server with a Unified Data-Driven Approach for Programming In Situ Analysis and Visualization"
+  sponsor: DOE
+  years: "2014–2018"
+  amount: "$540K"
+  role: "Participant (PI: C. Hansen)"
+  status: past
+
+- title: "UV-CDAT: Integration of ViSUS-based tools"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory and Polytechnic Institute of New York University"
+  years: "2012–2014"
+  amount: "$130K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Performance Analysis and Visualization at Exascale (PAVE)"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory"
+  years: "2011"
+  amount: "$65K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Sandia VTK"
+  sponsor: DOE
+  program: "Sandia National Laboratories"
+  years: "2011"
+  amount: "$125K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "End-to-End High-Performance Visualization and Data Analysis"
+  sponsor: DOE
+  program: "Lawrence Livermore National Laboratory"
+  years: "2010–2013"
+  amount: "$2.49M"
+  role: "Participant (PI: C. Johnson)"
+  status: past
+
+- title: "Algorithms for the Layout and Display of Large, Multi-Resolution, Time-Varying Graphs"
+  sponsor: DOE
+  program: "Sandia National Laboratories"
+  years: "2009–2010"
+  amount: "$121K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Image Segmentation and Feature Quantification for Advanced Radiography and Tomography"
+  sponsor: DOE
+  program: "LLNL Laboratory Directed Research and Development"
+  years: "2008–2011"
+  amount: "$354K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Cache-Oblivious Image Processing Algorithms"
+  sponsor: DOE
+  program: "LLNL Laboratory Directed Research and Development"
+  years: "2007"
+  amount: "$82K"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Streaming Techniques for Image Processing"
+  sponsor: DOE
+  program: "LLNL Laboratory Directed Research and Development"
+  years: "2005–2007"
+  amount: "$1.4M"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "Topology Based Data Exploration"
+  sponsor: DOE
+  program: "LLNL Laboratory Directed Research and Development"
+  years: "2004–2007"
+  amount: "$1.14M"
+  role: "PI (V. Pascucci)"
+  status: past
+
+- title: "ViSUS: Visualization Streams for Ultimate Scalability"
+  sponsor: DOE
+  program: "LLNL Laboratory Directed Research and Development"
+  years: "2001–2004"
+  amount: "$1.25M"
+  role: "PI (V. Pascucci)"
+  status: past
+  project: /research/openvisus/
+
+- title: "Enabling Transformational Science and Engineering Through Integrated Collaborative Visualization and Data Analysis for the National User Community"
+  sponsor: NSF
+  program: "Led by the University of Texas at Austin (ARRA)"
+  award: "0906379"
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=0906379
+  years: "2009–2013"
+  amount: "$848K (Utah)"
+  role: "Utah PI (V. Pascucci); led by K. Gaither"
+  status: past
+
+- title: "Image Processing of Large Data Sets: gigapixel imaging, surface modeling, and time-dependent topological analysis for subsurface simulations"
+  sponsor: Industry
+  program: "ExxonMobil"
+  amount: "$1.54M"
+  role: "Participant (PI: R. Whitaker)"
+  status: past
+
+- title: "Memory Care Partner"
+  sponsor: NIH
+  program: "Via AMS Inc."
+  years: "2016–2020"
+  amount: "$162K"
+  role: "Participant (PI: T. C. Andersen)"
+  status: past
+
+- title: "Coal to Carbon Fiber Program"
+  sponsor: State of Utah
+  program: "Utah Office of Energy Development"
+  years: "2018–2020"
+  amount: "$1.0M"
+  role: "Participant (PI: C. Johnson)"
+  status: past

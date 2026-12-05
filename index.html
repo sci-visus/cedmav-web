@@ -2,15 +2,23 @@
 layout: default
 ---
 <section class="hero">
+  <canvas class="contours" aria-hidden="true"></canvas>
   <div class="container hero-inner">
     <p class="eyebrow eyebrow-light">SCI Institute · University of Utah</p>
-    <h1>Center for Extreme Data Management, Analysis and Visualization</h1>
+    <h1>Center for <span class="hero-accent">Extreme Data</span> Management, Analysis and Visualization</h1>
     <p class="lead">Theoretical and algorithmic research, systems development, and tool deployment for dealing with extreme data.</p>
     <p class="hero-actions">
       <a class="button" href="{{ '/research/' | relative_url }}">Explore our research</a>
       <a class="button button-ghost" href="{{ '/news/' | relative_url }}">Latest news</a>
     </p>
   </div>
+  <p class="hero-legend" aria-hidden="true">
+    <span><i class="lg lg-max"></i>maximum</span>
+    <span><i class="lg lg-min"></i>minimum</span>
+    <span><i class="lg lg-saddle"></i>saddle</span>
+    <span><i class="lg lg-line"></i>separatrix</span>
+    <span class="lg-title">Live Morse–Smale complex of a time-varying scalar field</span>
+  </p>
 </section>
 
 <section class="section pillars-section">
@@ -68,10 +76,10 @@ layout: default
 
 <section class="impact">
   <div class="container impact-grid">
-    <div><span class="impact-value">{{ site.data.publications.stats.citations }}</span><span class="impact-label">Google Scholar citations (CEDMAV director)</span></div>
-    <div><span class="impact-value">{{ site.data.publications.stats.h_index }}</span><span class="impact-label">h-index (Google Scholar)</span></div>
-    <div><span class="impact-value">$42M</span><span class="impact-label">ARPA-H Harbor Health Cloud</span></div>
-    <div><span class="impact-value">$9M</span><span class="impact-label">NSF award making NSDF a national service</span></div>
+    <div><span class="impact-value count-up">{{ site.data.publications.stats.citations }}</span><span class="impact-label">Google Scholar citations (CEDMAV director)</span></div>
+    <div><span class="impact-value count-up">{{ site.data.publications.stats.h_index }}</span><span class="impact-label">h-index (Google Scholar)</span></div>
+    <div><span class="impact-value count-up">$42M</span><span class="impact-label">ARPA-H Harbor Health Cloud</span></div>
+    <div><span class="impact-value count-up">$9M</span><span class="impact-label">NSF award making NSDF a national service</span></div>
   </div>
 </section>
 

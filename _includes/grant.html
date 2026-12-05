@@ -1,0 +1,14 @@
+{%- assign g = include.grant -%}
+<article class="grant">
+  <span class="grant-sponsor sponsor-{{ g.sponsor | slugify }}">{{ g.sponsor }}</span>
+  <div class="grant-body">
+    <h3>{% if g.project %}<a href="{{ g.project | relative_url }}">{{ g.title }}</a>{% else %}{{ g.title }}{% endif %}</h3>
+    <p class="grant-meta">
+      {% if g.years %}<span>{{ g.years }}</span>{% endif %}
+      {% if g.amount %}<span>{{ g.amount }}</span>{% endif %}
+      {% if g.program %}<span>{{ g.program }}</span>{% endif %}
+      {% if g.award %}<span>Award {% if g.url %}<a href="{{ g.url }}">{{ g.award }}</a>{% else %}{{ g.award }}{% endif %}</span>{% endif %}
+    </p>
+    {% if g.role %}<p class="grant-role">{{ g.role }}</p>{% endif %}
+  </div>
+</article>
