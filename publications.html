@@ -44,6 +44,24 @@ intro: Selected publications by CEDMAV researchers, from foundational work in to
   </details>
 </figure>
 
+{% assign featured = pubs.recent | where_exp: "p", "p.image" %}
+{% if featured.size > 0 %}
+<section class="pub-section">
+  <h2>Featured recent work</h2>
+  <div class="paper-tiles">
+    {% for p in featured %}
+    <a class="paper-tile" href="{{ p.arxiv | default: p.url }}">
+      <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+      <span class="paper-tile-text">
+        <span class="eyebrow">{{ p.year }}{% if p.citations %} · {{ p.citations }} citations{% endif %}</span>
+        <strong>{{ p.title }}</strong>
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 <section class="pub-section">
   <h2>Research themes</h2>
   <div class="theme-grid">

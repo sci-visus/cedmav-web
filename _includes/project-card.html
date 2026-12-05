@@ -1,0 +1,15 @@
+{%- assign g = include.grant -%}
+{%- if g.project -%}{%- assign href = g.project | relative_url -%}{%- else -%}{%- assign href = g.url -%}{%- endif -%}
+<article class="pcard">
+  <div class="pcard-media sponsor-{{ g.sponsor | slugify }}">
+    {% if g.image %}<img src="{{ g.image | relative_url }}" alt="" loading="lazy">{% else %}<span class="pcard-fallback">{{ g.sponsor }}</span>{% endif %}
+    <span class="grant-sponsor sponsor-{{ g.sponsor | slugify }}">{{ g.sponsor }}</span>
+  </div>
+  <div class="pcard-body">
+    <p class="pcard-meta">{% if g.years %}<span>{{ g.years }}</span>{% endif %}{% if g.amount %}<span class="project-amount">{{ g.amount }}</span>{% endif %}</p>
+    <h3>{% if href %}<a href="{{ href }}">{{ g.title }}</a>{% else %}{{ g.title }}{% endif %}</h3>
+    {% if g.role %}<p class="pcard-role">{{ g.role }}</p>{% endif %}
+    {% if g.award %}<p class="pcard-award">{% if g.program %}{{ g.program }} · {% endif %}Award {% if g.url %}<a href="{{ g.url }}">{{ g.award }}</a>{% else %}{{ g.award }}{% endif %}</p>
+    {% elsif g.program %}<p class="pcard-award">{{ g.program }}</p>{% endif %}
+  </div>
+</article>

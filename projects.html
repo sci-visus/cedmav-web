@@ -7,28 +7,85 @@ intro: Major sponsored projects led by or involving CEDMAV researchers, funded b
 {% assign f = site.data.projects %}
 {% assign current = f | where: "status", "current" %}
 {% assign past = f | where: "status", "past" %}
+{% assign sponsors = "NSF,DOE,ARPA-H,NIH,Industry,State of Utah" | split: "," %}
 
-<section class="pub-stats" aria-label="Sponsors">
-  <div class="stat"><span class="stat-value">NSF</span><span class="stat-label">National Science Foundation</span></div>
-  <div class="stat"><span class="stat-value">DOE</span><span class="stat-label">Department of Energy and national laboratories</span></div>
-  <div class="stat"><span class="stat-value">ARPA-H</span><span class="stat-label">Advanced Research Projects Agency for Health</span></div>
-  <div class="stat"><span class="stat-value">Industry</span><span class="stat-label">ExxonMobil, Intel and others</span></div>
+<section class="pub-stats" aria-label="Summary">
+  <div class="stat"><span class="stat-value">{{ current.size }}</span><span class="stat-label">Active projects</span></div>
+  <div class="stat"><span class="stat-value">{{ f.size }}</span><span class="stat-label">Sponsored projects listed</span></div>
+  <div class="stat"><span class="stat-value">{{ sponsors.size }}</span><span class="stat-label">Sponsor types: NSF, DOE, ARPA-H, NIH, industry, state</span></div>
+  <div class="stat"><span class="stat-value">25+</span><span class="stat-label">Years of continuous funding, since 2001</span></div>
 </section>
 
 <section class="pub-section">
   <h2>Current projects</h2>
-  <div class="funding-list">{% for g in current %}{% include grant.html grant=g %}{% endfor %}</div>
+  <div class="project-tiles">
+    {% for g in current %}
+    <a class="project-tile" href="{% if g.project %}{{ g.project | relative_url }}{% else %}{{ g.url }}{% endif %}">
+      {% if g.image %}<img src="{{ g.image | relative_url }}" alt="" loading="lazy">{% endif %}
+      <span class="project-tile-text">
+        <span class="project-tile-meta">
+          <span class="grant-sponsor sponsor-{{ g.sponsor | slugify }}">{{ g.sponsor }}</span>
+          <span>{{ g.years }}</span>{% if g.amount %}<span class="project-amount">{{ g.amount }}</span>{% endif %}
+        </span>
+        <strong>{{ g.title }}</strong>
+        <span class="project-role">{{ g.role }}</span>
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="pub-section">
+  <h2>25 years of sponsored research</h2>
+  <figure class="chart-card timeline-card">
+    <figcaption>
+      <p class="muted">Each bar spans a project's funding period. Hover a bar for details. Projects without dates are listed below only.</p>
+      <p class="timeline-legend">
+        {% for sp in sponsors %}<span><i class="sw sponsor-{{ sp | slugify }}"></i>{{ sp }}</span>{% endfor %}
+      </p>
+    </figcaption>
+    {% assign y0 = 2000 %}{% assign span = 32 %}
+    <div class="gantt">
+      <div class="gantt-axis" aria-hidden="true">
+        {% for t in (0..6) %}{% assign yr = t | times: 5 | plus: y0 %}
+          <span style="left: {{ t | times: 5 | times: 100.0 | divided_by: span }}%">{{ yr }}</span>
+        {% endfor %}
+        {% assign nowx = site.time | date: '%Y' | plus: 0 | minus: y0 | times: 1.0 | divided_by: span %}
+        <span class="gantt-now" style="left: {{ nowx | times: 100 }}%">today</span>
+      </div>
+      <div class="gantt-nowline" style="--x: {{ nowx }}" aria-hidden="true"></div>
+      {% for sp in sponsors %}
+        {% assign rows = f | where: "sponsor", sp | where_exp: "g", "g.years" | sort: "years" %}
+        {% if rows.size > 0 %}
+        <div class="gantt-group">{{ sp }}</div>
+        {% for g in rows %}
+          {% assign ys = g.years | split: "–" %}
+          {% assign a = ys.first | plus: 0 %}{% assign b = ys.last | plus: 0 %}
+          {% assign left = a | minus: y0 | times: 100.0 | divided_by: span %}
+          {% assign width = b | minus: a | plus: 1 | times: 100.0 | divided_by: span %}
+          <div class="gantt-row">
+            <span class="gantt-label" title="{{ g.title }}">{{ g.title }}</span>
+            <span class="gantt-track">
+              <span class="gantt-bar sponsor-{{ sp | slugify }}{% if g.status == 'current' %} is-current{% endif %}{% if left > 35 %} tip-left{% endif %}" style="left: {{ left }}%; width: {{ width }}%" tabindex="0">
+                <span class="gantt-tip"><strong>{{ g.title }}</strong><br>{{ g.years }}{% if g.amount %} · {{ g.amount }}{% endif %}<br>{{ g.role }}</span>
+              </span>
+            </span>
+          </div>
+        {% endfor %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </figure>
 </section>
 
 <section class="pub-section">
   <h2>Past projects</h2>
   {% assign past = past | sort: "years", "first" | reverse %}
-  {% assign sponsors = "NSF,DOE,NIH,Industry,State of Utah" | split: "," %}
   {% for sp in sponsors %}
     {% assign items = past | where: "sponsor", sp %}
     {% if items.size > 0 %}
     <h3 class="pub-year">{{ sp }}</h3>
-    <div class="funding-list">{% for g in items %}{% include grant.html grant=g %}{% endfor %}</div>
+    <div class="pcard-grid">{% for g in items %}{% include project-card.html grant=g %}{% endfor %}</div>
     {% endif %}
   {% endfor %}
   <p class="muted">Award information from NSF Award Search, USAspending.gov and CEDMAV records. Amounts are total awards as reported by the sponsor.</p>

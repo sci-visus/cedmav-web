@@ -1,6 +1,8 @@
 # Publications shown on /publications/.
 # Source: Google Scholar profile of Valerio Pascucci (December 2026).
 # To add a paper, copy an entry under `recent:` and edit it. Names in <strong> are CEDMAV members.
+# Optional `image:` (a figure from the paper, in assets/images/papers/) puts the paper in the
+# "Featured recent work" tiles; optional `arxiv:` adds an open-access link.
 
 scholar_url: https://scholar.google.com/citations?hl=en&user=Wh-qjBsAAAAJ
 updated: "December 2026"
@@ -50,11 +52,15 @@ recent:
     year: 2026
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:kk7MRXTjMocC
     citations: 1
+    image: /assets/images/papers/paper-2507.13297.jpg
+    arxiv: https://arxiv.org/abs/2507.13297
   - title: "Multi-Agent Discovery and Resource-Aware Autonomous Exploration of Scientific Datasets"
     authors: "<strong>A Panta</strong>, H Lee, <strong>G Scorzelli</strong>, K Yun, <strong>V Pascucci</strong>"
     venue: "2026 IEEE International Conference on eScience (eScience), 848-857"
     year: 2026
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:DGpvO1n63MYC
+    image: /assets/images/papers/paper-2608.22045.jpg
+    arxiv: https://arxiv.org/abs/2608.22045
   - title: "Tensions between FAIR principles and scientific data practice from researcher interviews"
     authors: "<strong>A Gyulassy</strong>, <strong>S Petruzza</strong>, M Sutherlin, J Christopher, J Marquez, et al."
     venue: "2026 IEEE International Conference on eScience (eScience), 100-106"
@@ -94,11 +100,15 @@ recent:
     year: 2026
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:rQKKVauEoioC
     citations: 3
+    image: /assets/images/papers/paper-2603.07053.jpg
+    arxiv: https://arxiv.org/abs/2603.07053
   - title: "PC-MIL: Decoupling Feature Resolution from Supervision Scale in Whole-Slide Learning"
     authors: "<strong>SF Ahmed</strong>, <strong>G Rasineni</strong>, F Koehler, AZB Aziz, M Wang, <strong>A Gyulassy</strong>, et al."
     venue: "arXiv preprint arXiv:2604.12100"
     year: 2026
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:W8gSVh4kTHQC
+    image: /assets/images/papers/paper-2604.12100.jpg
+    arxiv: https://arxiv.org/abs/2604.12100
   - title: "Expanding Access to Science Participation: A FAIR Framework for Petascale Data Visualization and Analytics"
     authors: "<strong>A Panta</strong>, A Sahistan, X Huang, AA Gooch, <strong>G Scorzelli</strong>, H Torres, P Klein, et al."
     venue: "IEEE Transactions on Visualization and Computer Graphics"
@@ -111,17 +121,23 @@ recent:
     year: 2025
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:00hq1xGbIBsC
     citations: 4
+    image: /assets/images/papers/paper-2602.05837.jpg
+    arxiv: https://arxiv.org/abs/2602.05837
   - title: "Scalable climate data analysis: Balancing petascale fidelity and computational cost"
     authors: "<strong>A Panta</strong>, A Gooch, <strong>G Scorzelli</strong>, M Taufer, <strong>V Pascucci</strong>"
     venue: "2025 IEEE 25th International Symposium on Cluster, Cloud and Internet …"
     year: 2025
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:Ef4XXjhdXvQC
     citations: 5
+    image: /assets/images/papers/paper-2507.08006.jpg
+    arxiv: https://arxiv.org/abs/2507.08006
   - title: "Approximate Puzzlepiece Compositing"
     authors: "X Huang, W Usher, <strong>V Pascucci</strong>"
     venue: "IEEE Transactions on Visualization and Computer Graphics 31 (6), 3746-3757"
     year: 2025
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:hXkWDDAEazwC
+    image: /assets/images/papers/paper-2501.12581.jpg
+    arxiv: https://arxiv.org/abs/2501.12581
   - title: "The ECP ALPINE project: In situ and post hoc visualization infrastructure and analysis capabilities for exascale"
     authors: "J Ahrens, M Arienti, U Ayachit, J Bennett, R Binyahib, A Biswas, et al."
     venue: "The International Journal of High Performance Computing Applications 39 (1 …"
@@ -158,6 +174,8 @@ recent:
     year: 2024
     url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wh-qjBsAAAAJ&pagesize=60&sortby=pubdate&citation_for_view=Wh-qjBsAAAAJ:d3xjRt2Mi1YC
     citations: 4
+    image: /assets/images/papers/paper-2408.11957.jpg
+    arxiv: https://arxiv.org/abs/2408.11957
   - title: "“Understanding robustness lottery”: a geometric visual comparative analysis of neural network pruning approaches"
     authors: "Z Li, S Liu, X Yu, K Bhavya, J Cao, JD Diffenderfer, <strong>PT Bremer</strong>, <strong>V Pascucci</strong>"
     venue: "IEEE transactions on visualization and computer graphics 31 (9), 6337-6352"

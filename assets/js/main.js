@@ -253,7 +253,7 @@ document.querySelectorAll('canvas.contours').forEach(contours);
 // ---------------------------------------------------------------------------
 if (!reduceMotion && 'IntersectionObserver' in window) {
   const targets = document.querySelectorAll(
-    '.card, .pillar, .event-card, .stat, .theme-card, .grant, .person, .people-chip, .feature, .software-card');
+    '.card, .pillar, .event-card, .stat, .theme-card, .grant, .person, .people-chip, .feature, .software-card, .paper-tile, .pcard, .project-tile');
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (!e.isIntersecting) return;

@@ -4,6 +4,7 @@
 #   amount:  total award as reported by the sponsor (optional)
 #   url:     official award record (optional)
 #   project: page on this site (optional)
+#   image:   picture for current-project tiles (optional)
 # Sources: NSF Award Search, USAspending.gov, ARPA-H announcement, CEDMAV records (December 2026).
 
 - title: "Harbor Health Cloud (HARBOR): secure national platform for medical imaging AI"
@@ -11,6 +12,7 @@
   years: "2026–2029"
   amount: "up to $42M"
   role: "Co-lead with Boston Children's Hospital; Utah team led by V. Pascucci"
+  image: /assets/images/uploads/HARBOR_press_image.jpg
   status: current
   project: /research/harbor-health-cloud/
 
@@ -22,6 +24,7 @@
   years: "2026–2029"
   amount: "$9.0M"
   role: "Co-PI (V. Pascucci); led by University of Tennessee, Knoxville"
+  image: /assets/images/uploads/nsdf-summit-2026.jpg
   status: current
   project: /research/national-science-data-fabric/
 
@@ -33,6 +36,7 @@
   years: "2021–2027"
   amount: "$5.6M"
   role: "Lead institution (PI: V. Pascucci)"
+  image: /assets/images/uploads/nsdf-climate.jpg
   status: current
   project: /research/national-science-data-fabric/
 
@@ -44,6 +48,7 @@
   years: "2021–2026"
   amount: "$8.0M"
   role: "Co-PI (V. Pascucci); led by University of Southern California"
+  image: /assets/images/uploads/cicompass_launch_pressrelease_3_1_.jpg
   status: current
   project: /research/ci-compass/
 
@@ -55,6 +60,7 @@
   years: "2023–2028"
   amount: "$5.0M"
   role: "Co-PI (V. Pascucci)"
+  image: /assets/images/uploads/Partners-Fig-Sep-2023.jpg
   status: current
   project: /news/university-of-utah-and-university-of-calgary-launch-u-s-canada-center/
 
@@ -66,6 +72,7 @@
   years: "2025–2027"
   amount: "$300K"
   role: "ViSUS LLC (CEDMAV spin-off)"
+  image: /assets/images/uploads/Valerio-Pascucci-Data-Access-768x361-1.png
   status: current
   project: /research/openvisus/
 
@@ -76,6 +83,7 @@
   years: "2019–2022"
   amount: "$300K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/nsdf-ai-driven.jpg
   status: past
 
 - title: "Pilot Study for a Cyberinfrastructure Center of Excellence"
@@ -85,6 +93,7 @@
   years: "2018–2021"
   amount: "$3.0M"
   role: "Co-PI (V. Pascucci)"
+  image: /assets/images/uploads/cointelegraph.jpg
   status: past
   project: /research/ci-compass/
 
@@ -96,6 +105,7 @@
   years: "2016–2022"
   amount: "$896K"
   role: "ViSUS LLC (CEDMAV spin-off)"
+  image: /assets/images/uploads/visoar-ag.jpg
   status: past
   project: /research/visoar-for-agriculture/
 
@@ -107,6 +117,7 @@
   years: "2016–2019"
   amount: "$300K"
   role: "PI (V. Pascucci), co-PI A. Angelucci"
+  image: /assets/images/uploads/tiled_neurons_large_f.jpg
   status: past
 
 - title: "DMREF/GOALI: Novel 3D Experiments, Simulations, and Optimization for Accelerated Design of Open-Cell Metallic Foams"
@@ -116,6 +127,7 @@
   years: "2016–2021"
   amount: "$952K"
   role: "Co-PI (V. Pascucci)"
+  image: /assets/images/uploads/Manycore1.png
   status: past
 
 - title: "PFI:AIR-TT: Cost Effective Solutions for Storage and Access of Massive Imagery"
@@ -125,6 +137,7 @@
   years: "2016–2017"
   amount: "$199K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/figure1ab.png
   status: past
 
 - title: "I-Corps: Commercialization of Multiplatform Gigapixel Imaging and Annotation Software"
@@ -134,6 +147,7 @@
   years: "2015"
   amount: "$50K"
   role: "PI (A. Gyulassy)"
+  image: /assets/images/uploads/leo-dec-scaled.jpg
   status: past
 
 - title: "CGV Large: Coupling Simulation and Mesh Generation using Computational Topology"
@@ -143,6 +157,7 @@
   years: "2013–2018"
   amount: "$1.19M"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/JohnEdward.png
   status: past
 
 - title: "Scalable Algorithms for Multiscale Modeling and Analysis of Turbulent Combustion"
@@ -152,6 +167,7 @@
   years: "2010–2016"
   amount: "$1.5M"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/PIDX.png
   status: past
 
 - title: "EAGER: Exploring Morse Theoretic Tools for Automatic Mesh Generation and Simulation on Surfaces"
@@ -161,6 +177,7 @@
   years: "2010–2011"
   amount: "$100K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/MSCEER.png
   status: past
 
 - title: "Scalable Data Management, Analysis, and Visualization (SDAV) Institute"
@@ -170,6 +187,7 @@
   years: "2012–2018"
   amount: "$2.25M (Utah)"
   role: "Utah PI (V. Pascucci)"
+  image: /assets/images/uploads/image003.png
   status: past
 
 - title: "PIPER: Performance Insight for Programmers and Exascale Runtimes"
@@ -179,6 +197,7 @@
   years: "2013–2017"
   amount: "$572K"
   role: "Utah PI (V. Pascucci)"
+  image: /assets/images/uploads/Manycore2.png
   status: past
 
 - title: "Carbon-Capture Multidisciplinary Simulation Center: UQ-Predictive Simulation for High-Efficiency Electric Power Generation with Carbon Capture"
@@ -188,6 +207,7 @@
   years: "2014–2020"
   amount: "$21.3M center"
   role: "Data management task"
+  image: /assets/images/uploads/Particledetonation.png
   status: past
 
 - title: "Unconventional and Renewable Energy Research Utilizing Advanced Computer Simulations"
@@ -196,6 +216,7 @@
   years: "2010–2014"
   amount: "$7.0M"
   role: "Participant (PI: C. Johnson)"
+  image: /assets/images/uploads/nsdf-geotiled.jpg
   status: past
 
 - title: "ECP ALPINE: in situ visualization and analysis infrastructure for exascale"
@@ -204,6 +225,7 @@
   years: "2019"
   amount: "$94K"
   role: "Utah PI (V. Pascucci)"
+  image: /assets/images/uploads/OSPRay2.png
   status: past
 
 - title: "Visualization and Analytics Center for Enabling Technologies (VACET)"
@@ -212,6 +234,7 @@
   years: "2006–2011"
   amount: "$2.2M"
   role: "Utah PI (V. Pascucci)"
+  image: /assets/images/uploads/image007.png
   status: past
 
 - title: "Variable Precision Computing Strategic Initiative"
@@ -220,6 +243,7 @@
   years: "2017–2019"
   amount: "$295K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/foot_isosurface_2k_v1.png
   status: past
 
 - title: "Advanced Quantitative Characterization for Manufacturing"
@@ -228,6 +252,7 @@
   years: "2020"
   amount: "$100K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/image005.png
   status: past
 
 - title: "Topological Methods and Weaving Tracing for Seismic Image Processing and Annotation"
@@ -236,12 +261,14 @@
   years: "2018–2020"
   amount: "$685K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/topology.png
   status: past
 
 - title: "Intel Parallel Computing Center for Data Analysis and Visualization"
   sponsor: Industry
   program: "Intel"
   role: "Utah IPCC"
+  image: /assets/images/uploads/intel.png
   status: past
   project: /research/large-data-visualization/
 
@@ -251,6 +278,7 @@
   award: "DE-SC0020549"
   amount: "$65K"
   role: "ViSUS LLC (CEDMAV spin-off)"
+  image: /assets/images/uploads/visoar-ces-sm.png
   status: past
 
 - title: "Topological Analysis for HEAF"
@@ -259,6 +287,7 @@
   years: "2019–2020"
   amount: "$87K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/TALLAS.png
   status: past
 
 - title: "Integrated IDX Data Server with Earth System Grid Federation (ESGF) Node"
@@ -267,6 +296,7 @@
   years: "2014–2015"
   amount: "$100K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/weather.png
   status: past
 
 - title: "Integrated IDX Data Server with a Unified Data-Driven Approach for Programming In Situ Analysis and Visualization"
@@ -274,6 +304,7 @@
   years: "2014–2018"
   amount: "$540K"
   role: "Participant (PI: C. Hansen)"
+  image: /assets/images/uploads/SC2014-PIDX-soft-signage.jpg
   status: past
 
 - title: "UV-CDAT: Integration of ViSUS-based tools"
@@ -282,6 +313,7 @@
   years: "2012–2014"
   amount: "$130K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/all_from_all_sdv-1024x702.png
   status: past
 
 - title: "Performance Analysis and Visualization at Exascale (PAVE)"
@@ -290,6 +322,7 @@
   years: "2011"
   amount: "$65K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/kaust_workshop.png
   status: past
 
 - title: "Sandia VTK"
@@ -298,6 +331,7 @@
   years: "2011"
   amount: "$125K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/OSPRay3.png
   status: past
 
 - title: "End-to-End High-Performance Visualization and Data Analysis"
@@ -306,6 +340,7 @@
   years: "2010–2013"
   amount: "$2.49M"
   role: "Participant (PI: C. Johnson)"
+  image: /assets/images/uploads/powerwall_alessandra_f.jpg
   status: past
 
 - title: "Algorithms for the Layout and Display of Large, Multi-Resolution, Time-Varying Graphs"
@@ -314,6 +349,7 @@
   years: "2009–2010"
   amount: "$121K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/detail_zoom_f.jpg
   status: past
 
 - title: "Image Segmentation and Feature Quantification for Advanced Radiography and Tomography"
@@ -322,6 +358,7 @@
   years: "2008–2011"
   amount: "$354K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/histology.jpg
   status: past
 
 - title: "Cache-Oblivious Image Processing Algorithms"
@@ -330,6 +367,7 @@
   years: "2007"
   amount: "$82K"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/IntelAaron.png
   status: past
 
 - title: "Streaming Techniques for Image Processing"
@@ -338,6 +376,7 @@
   years: "2005–2007"
   amount: "$1.4M"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/Brain-Image-2-scaled.jpg
   status: past
 
 - title: "Topology Based Data Exploration"
@@ -346,6 +385,7 @@
   years: "2004–2007"
   amount: "$1.14M"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/PacVis2014-bestpaper_news.png
   status: past
 
 - title: "ViSUS: Visualization Streams for Ultimate Scalability"
@@ -354,6 +394,7 @@
   years: "2001–2004"
   amount: "$1.25M"
   role: "PI (V. Pascucci)"
+  image: /assets/images/uploads/visus-david_news.png
   status: past
   project: /research/openvisus/
 
@@ -365,6 +406,7 @@
   years: "2009–2013"
   amount: "$848K (Utah)"
   role: "Utah PI (V. Pascucci); led by K. Gaither"
+  image: /assets/images/uploads/Cam2.png
   status: past
 
 - title: "Image Processing of Large Data Sets: gigapixel imaging, surface modeling, and time-dependent topological analysis for subsurface simulations"
@@ -372,6 +414,7 @@
   program: "ExxonMobil"
   amount: "$1.54M"
   role: "Participant (PI: R. Whitaker)"
+  image: /assets/images/uploads/Cam3.png
   status: past
 
 - title: "Memory Care Partner"
@@ -388,4 +431,5 @@
   years: "2018–2020"
   amount: "$1.0M"
   role: "Participant (PI: C. Johnson)"
+  image: /assets/images/uploads/Manycore3.png
   status: past
