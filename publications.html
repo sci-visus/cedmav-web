@@ -28,8 +28,10 @@ intro: Selected publications by CEDMAV researchers, from foundational work in to
         <div class="bar-col" tabindex="0">
           <div class="bar" style="height: {{ h }}%"></div>
           <span class="bar-tip">{{ y.year }}: <strong>{{ y.count }}</strong> citations</span>
-          {% assign mod = y.year | modulo: 5 %}
-          <span class="bar-label">{% if mod == 0 or forloop.first or forloop.last %}{{ y.year }}{% endif %}</span>
+          {% assign mod5 = y.year | modulo: 5 %}{% assign mod10 = y.year | modulo: 10 %}
+          {% if mod10 == 0 %}<span class="bar-label">{{ y.year }}</span>
+          {% elsif mod5 == 0 %}<span class="bar-label bar-label-minor">{{ y.year }}</span>
+          {% elsif forloop.first or forloop.last %}<span class="bar-label bar-label-edge">{{ y.year }}</span>{% endif %}
         </div>
       {% endfor %}
     </div>
