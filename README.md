@@ -6,7 +6,7 @@ Jekyll site, published to GitHub Pages on every push to `main`.
 
 ```bash
 bundle install
-bundle exec jekyll serve   # http://localhost:4000/cedmav-web/
+bundle exec jekyll serve   # http://localhost:4000/
 ```
 
 
