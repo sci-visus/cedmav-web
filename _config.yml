@@ -9,8 +9,8 @@ description: >-
   tool deployment for dealing with extreme data.
 
 # Where the site is published (custom domain, set in GitHub > Settings > Pages).
-# cedmav.org and cedmav.com are forwarded here by the registrar (GoDaddy).
-url: "https://cedmav.sci.utah.edu"
+# cedmav.com and cedmav.sci.utah.edu forward here.
+url: "https://cedmav.org"
 baseurl: ""
 
 # Links shown in the footer
