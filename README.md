@@ -1,5 +1,11 @@
 # CEDMAV website
 
+Links:
+- https://cedmav.org (GoDaddy)
+- https://cedmav.com (hard redirect by GoDaddy)
+- https://cedmav.sci.utah.edu (hard redirect by SCI IT)
+
+
 Jekyll site, published to GitHub Pages on every push to `main`.
 
 ## Preview locally
