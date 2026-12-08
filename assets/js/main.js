@@ -246,7 +246,15 @@ function contours(canvas) {
     if (running) requestAnimationFrame(loop);
   }).observe(canvas);
 }
-document.querySelectorAll('canvas.contours').forEach(contours);
+// Prefer the MSCEER Morse-Smale background (assets/js/vendor/msceer-background.js);
+// fall back to contours() above if the vendored file failed to load.
+document.querySelectorAll('canvas.contours').forEach((canvas) => {
+  if (window.MSCEERBackground) {
+    MSCEERBackground.mount(canvas, { strength: parseFloat(canvas.dataset.strength || '1') });
+  } else {
+    contours(canvas);
+  }
+});
 
 // ---------------------------------------------------------------------------
 // Reveal elements as they scroll into view
