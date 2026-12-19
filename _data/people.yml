@@ -28,6 +28,11 @@
       photo: attila-gyulassy.jpg
       profile: attila-gyulassy
       home: true
+    - name: Amy Gooch
+      roles: ["Technical Portfolio Manager, CEDMAV", "SCI Institute"]
+      photo: amy-gooch.jpg
+      url: https://sci.utah.edu/people/amy-gooch/
+      home: true
 
 - group: Faculty
   people:
