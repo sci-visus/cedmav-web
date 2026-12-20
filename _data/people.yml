@@ -31,7 +31,7 @@
     - name: Amy Gooch
       roles: ["Technical Portfolio Manager, CEDMAV", "SCI Institute"]
       photo: amy-gooch.jpg
-      url: https://sci.utah.edu/people/amy-gooch/
+      profile: amy-gooch
       home: true
 
 - group: Faculty
